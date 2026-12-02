@@ -1,7 +1,6 @@
 "use client"
 
 import { useLayoutEffect, useRef } from "react"
-import Image from "next/image"
 import gsap from "gsap"
 import { yearsOfExperience } from "@/lib/business"
 import Button from "./ui/Button"
@@ -62,15 +61,18 @@ export default function Hero() {
     <section className={styles.hero} ref={rootRef}>
       <div className={styles.visual}>
         <div className={styles.imageWrap}>
-          <Image
-            src="/images/landing-page.jpeg"
-            alt="BMS Tent House event collage — premium tent canopy, dining tables, lounge furniture, stage with sound and lighting, and cooling equipment"
-            fill
-            priority
-            loading="eager"
-            sizes="100vw"
-            className={styles.imageEl}
-          />
+          <picture>
+            <source media="(min-width: 768px)" srcSet="/images/hero-desktop.webp" width="1600" height="900" />
+            <img
+              src="/images/hero-mobile.webp"
+              width="900"
+              height="1600"
+              alt="BMS Tent House event collage — premium tent canopy, dining tables, lounge furniture, stage with sound and lighting, and cooling equipment"
+              fetchPriority="high"
+              decoding="async"
+              className={styles.imageEl}
+            />
+          </picture>
         </div>
 
         <div className={styles.content}>

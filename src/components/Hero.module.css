@@ -9,19 +9,9 @@
   display: flex;
   align-items: flex-start;
   overflow: hidden;
-  min-height: 85vh;
-}
-
-@media (min-width: 768px) {
-  .visual {
-    min-height: 90vh;
-  }
-}
-
-@media (min-width: 1024px) {
-  .visual {
-    min-height: 100vh;
-  }
+  background-color: #f4e1cb; /* Warm Ivory — blends in while the image loads */
+  /* Mobile: portrait artwork (9:16) — never shorter than the image's own ratio */
+  min-height: max(177.78vw, 760px);
 }
 
 .imageWrap {
@@ -31,19 +21,45 @@
 }
 
 .imageEl {
+  display: block;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
-  object-position: center center;
+  /* Keep the event setup (bottom) in view; trim only a sliver off the sides */
+  object-position: 40% 100%;
 }
 
 @media (min-width: 768px) {
+  .visual {
+    min-height: 90vh;
+  }
+
   .imageEl {
-    object-position: 60% center;
+    object-position: 38% center;
+  }
+
+  /* Soft Warm Ivory fade keeps the copy readable where the text sits
+     over the artwork on tablets. */
+  .imageWrap::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(244, 225, 203, 0.9) 0%, rgba(244, 225, 203, 0.55) 45%, rgba(244, 225, 203, 0) 70%);
+    pointer-events: none;
   }
 }
 
 @media (min-width: 1024px) {
+  .visual {
+    min-height: 100vh;
+  }
+
   .imageEl {
     object-position: center center;
+  }
+
+  .imageWrap::after {
+    display: none;
   }
 }
 
@@ -53,6 +69,17 @@
   z-index: 2;
   width: 100%;
   padding: calc(var(--header-height) + 16px) 24px 36px;
+}
+
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .content {
+    position: absolute;
+    top: 46%;
+    left: 5%;
+    transform: translateY(-50%);
+    width: 52%;
+    padding: 0;
+  }
 }
 
 @media (min-width: 1024px) {
@@ -270,33 +297,10 @@
   }
 }
 
-/* Phones & tablets: same layout as desktop — headline and buttons sit over
-   the cream top of the artwork, the furniture scene fills the bottom. */
-@media (max-width: 1023.98px) {
-  .visual {
-    min-height: max(100svh, 900px);
-  }
-
-  .imageEl {
-    object-fit: cover;
-    object-position: 46% 100%;
-  }
-
-  .imageWrap::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-      180deg,
-      rgba(244, 239, 228, 0.95) 0%,
-      rgba(244, 239, 228, 0.85) 38%,
-      rgba(244, 239, 228, 0) 62%
-    );
-    pointer-events: none;
-  }
-
+/* Mobile: compact the CTA row so the copy fits in the ivory area above the setup */
+@media (max-width: 767.98px) {
   .content {
-    padding-bottom: 24px;
+    padding-bottom: 0;
   }
 
   .actions {
@@ -304,10 +308,7 @@
     flex-wrap: wrap;
   }
 
-  .actionItem {
-    width: auto;
-  }
-
+  .actionItem,
   .actionItem > a,
   .actionItem > button {
     width: auto;
