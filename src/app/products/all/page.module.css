@@ -11,21 +11,21 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: clamp(9.6px, calc(8.8px + 0.222vw), 12px);
+  font-size: clamp(11px, calc(8.8px + 0.222vw), 12px);
   text-transform: uppercase;
   letter-spacing: var(--tracking-widest-xl);
-  color: rgba(255, 255, 240, 0.7);
+  color: var(--color-ivory);
 }
 
 .backLink:hover {
-  color: var(--color-powder);
+  color: var(--color-ivory);
 }
 
 .script {
   margin-top: 16px;
   font-size: clamp(20px, 1.78vw + 0.4rem, 32px);
   line-height: 1;
-  color: var(--color-powder);
+  color: var(--color-ivory);
 }
 
 .heading {
@@ -43,8 +43,8 @@
 .description {
   margin-top: 12px;
   max-width: 560px;
-  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
-  color: rgba(255, 255, 240, 0.75);
+  font-size: clamp(12px, calc(10.3px + 0.259vw), 14px);
+  color: var(--color-ivory);
 }
 
 .section {

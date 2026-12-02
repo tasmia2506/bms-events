@@ -87,8 +87,8 @@
 
 .label {
   margin-top: 4px;
-  font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
+  font-size: clamp(11px, calc(8.1px + 0.204vw), 11px);
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--color-ink);
+  color: var(--color-royal);
 }

@@ -38,7 +38,7 @@ export default function FeaturedProducts() {
             <h2 className={styles.heading}>A Curated Collection of Event Essentials.</h2>
             <p className={styles.lead}>Premium tents, furniture and event equipment for every occasion.</p>
           </div>
-          <Button to="/products/all" variant="lemon" pill icon="arrow-up-right" className={styles.viewAllLink}>
+          <Button to="/products/all" variant="dark" pill icon="arrow-up-right" className={styles.viewAllLink}>
             View All Rentals
           </Button>
         </div>

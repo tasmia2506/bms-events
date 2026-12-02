@@ -26,7 +26,7 @@ export default function InquiryCta() {
   return (
     <section className={styles.cta} ref={sectionRef}>
       <Image
-        src="/images/backgrounds/cta-bg-v2.webp"
+        src="/images/backgrounds/cta-background.webp"
         alt=""
         aria-hidden="true"
         fill

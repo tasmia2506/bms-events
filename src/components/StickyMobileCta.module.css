@@ -6,7 +6,7 @@
   z-index: 60;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  border-top: 1px solid rgba(73, 42, 26, 0.1);
+  border-top: none;
   background-color: var(--color-ivory);
   box-shadow: 0 -4px 12px rgba(73, 42, 26, 0.06);
 }
@@ -36,12 +36,12 @@
   border: 0;
   font: inherit;
   cursor: pointer;
-  background-color: var(--color-royal);
+  background-color: var(--color-powder-dark);
   color: var(--color-ivory);
 }
 
 .label {
-  font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
+  font-size: clamp(11px, calc(8.1px + 0.204vw), 11px);
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }

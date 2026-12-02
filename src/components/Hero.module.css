@@ -11,7 +11,7 @@
   overflow: hidden;
   background-color: #fffff0; /* Warm Ivory — blends in while the image loads */
   /* Mobile: portrait artwork (9:16) — never shorter than the image's own ratio */
-  min-height: max(177.78vw, 760px);
+  min-height: max(177.78vw, 975px);
 }
 
 .imageWrap {
@@ -101,7 +101,7 @@
   padding: 8px 14px;
   border-radius: 999px;
   background-color: var(--color-royal);
-  font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
+  font-size: clamp(11px, calc(8.1px + 0.204vw), 11px);
   text-transform: uppercase;
   letter-spacing: var(--tracking-widest-xl);
   color: var(--color-ivory);
@@ -181,7 +181,7 @@
   letter-spacing: 0.04em;
   font-size: clamp(12.8px, calc(11.7px + 0.296vw), 16px);
   line-height: 1.6;
-  color: rgba(73, 42, 26, 0.72);
+  color: var(--color-royal);
   overflow-wrap: break-word;
 }
 
@@ -257,10 +257,10 @@
   padding: 8px 14px;
   border-radius: 999px;
   background-color: rgba(255, 255, 240, 0.85);
-  font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
+  font-size: clamp(11px, calc(8.1px + 0.204vw), 11px);
   text-transform: uppercase;
   letter-spacing: var(--tracking-widest-xl);
-  color: var(--color-ink);
+  color: var(--color-royal);
 }
 
 .scrollCue {
@@ -279,7 +279,7 @@
     font-size: clamp(9px, calc(7.3px + 0.185vw), 10px);
     text-transform: uppercase;
     letter-spacing: var(--tracking-widest-xl);
-    color: var(--color-ink);
+    color: var(--color-royal);
   }
 }
 

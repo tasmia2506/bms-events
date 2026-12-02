@@ -3,7 +3,7 @@
   padding-top: var(--header-height);
   background-color: var(--color-royal-soft);
   background-image: linear-gradient(135deg, rgba(73, 42, 26, 0.88) 0%, rgba(73, 42, 26, 0.82) 45%, rgba(145, 103, 77, 0.55) 100%),
-    url("/images/backgrounds/contact-floral-dark.jpg");
+    url("/images/backgrounds/contact-page-background.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -42,7 +42,7 @@
 .eyebrow {
   font-size: clamp(20px, 1.78vw + 0.4rem, 32px);
   line-height: 1;
-  color: var(--color-powder);
+  color: var(--color-ivory);
 }
 
 .heroHeading {
@@ -59,7 +59,7 @@
 }
 
 .heroHighlight {
-  color: var(--color-powder);
+  color: var(--color-ivory);
 }
 
 .heroLead {
@@ -67,7 +67,7 @@
   max-width: 440px;
   font-size: clamp(12px, calc(11.0px + 0.278vw), 15px);
   line-height: 1.65;
-  color: rgba(255, 255, 240, 0.75);
+  color: var(--color-ivory);
 }
 
 .badgeRow {
@@ -83,7 +83,7 @@
   gap: 8px;
   padding: 9px 16px;
   border-radius: 999px;
-  font-size: clamp(9.6px, calc(8.8px + 0.222vw), 12px);
+  font-size: clamp(11px, calc(8.8px + 0.222vw), 12px);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -95,12 +95,12 @@
 }
 
 .badgeMagenta svg {
-  color: var(--color-powder);
+  color: var(--color-ivory);
 }
 
 .badgeLemon {
   background-color: var(--color-powder);
-  color: var(--color-ink);
+  color: var(--color-royal);
 }
 
 .badgeLemon svg {
@@ -151,7 +151,7 @@
   border-radius: 999px;
   background-color: #fffff0;
   font-family: var(--font-display);
-  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
+  font-size: clamp(12px, calc(10.3px + 0.259vw), 14px);
   font-weight: 700;
   color: var(--color-royal);
 }
@@ -161,11 +161,11 @@
 }
 
 .personLemon .personAvatar {
-  color: var(--color-ink);
+  color: var(--color-royal);
 }
 
 .personName {
-  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
+  font-size: clamp(12px, calc(10.3px + 0.259vw), 14px);
   font-weight: 600;
 }
 
@@ -174,20 +174,20 @@
 }
 
 .personLemon .personName {
-  color: var(--color-ink);
+  color: var(--color-royal);
 }
 
 .personRole {
   margin-top: 2px;
-  font-size: clamp(9.6px, calc(8.8px + 0.222vw), 12px);
+  font-size: clamp(11px, calc(8.8px + 0.222vw), 12px);
 }
 
 .personMagenta .personRole {
-  color: rgba(255, 255, 240, 0.7);
+  color: var(--color-ivory);
 }
 
 .personLemon .personRole {
-  color: rgba(73, 42, 26, 0.6);
+  color: var(--color-royal);
 }
 
 .heroFormCard {
@@ -213,7 +213,7 @@
   margin: 10px auto 0;
   width: 64px;
   height: 1px;
-  background-color: rgba(73, 42, 26, 0.2);
+  background-color: transparent;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -223,15 +223,15 @@
   display: inline-flex;
   padding: 0 8px;
   background-color: #fffff0;
-  font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
-  color: var(--color-powder-dark);
+  font-size: clamp(11px, calc(8.1px + 0.204vw), 11px);
+  color: var(--color-royal);
 }
 
 .formLead {
   margin-top: 8px;
-  font-size: clamp(10.8px, calc(9.9px + 0.250vw), 13.5px);
+  font-size: clamp(12px, calc(9.9px + 0.250vw), 13.5px);
   line-height: 1.6;
-  color: rgba(73, 42, 26, 0.6);
+  color: var(--color-royal);
 }
 
 .formWrap {
@@ -289,14 +289,14 @@
 .infoTitle {
   margin-top: 18px;
   font-size: clamp(14.4px, calc(13.2px + 0.333vw), 18px);
-  color: var(--color-ink);
+  color: var(--color-royal);
 }
 
 .infoText {
   margin-top: 16px;
-  font-size: clamp(10.8px, calc(9.9px + 0.250vw), 13.5px);
+  font-size: clamp(12px, calc(9.9px + 0.250vw), 13.5px);
   line-height: 1.6;
-  color: rgba(73, 42, 26, 0.6);
+  color: var(--color-royal);
 }
 
 .infoPhone {
@@ -318,7 +318,7 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--color-ink);
+  color: var(--color-royal);
 }
 
 .branchMini {
@@ -326,8 +326,8 @@
   display: flex;
   flex-direction: column;
   gap: 6px;
-  font-size: clamp(10.4px, calc(9.5px + 0.241vw), 13px);
-  color: rgba(73, 42, 26, 0.55);
+  font-size: clamp(12px, calc(9.5px + 0.241vw), 13px);
+  color: var(--color-royal);
 }
 
 .infoCopyWrap {
@@ -362,7 +362,7 @@
   line-height: 1;
   text-transform: none;
   letter-spacing: 0;
-  color: var(--color-powder);
+  color: var(--color-ivory);
 }
 
 @media (min-width: 768px) {
@@ -426,11 +426,11 @@
 }
 
 .mapOverlayLabel {
-  font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
+  font-size: clamp(11px, calc(8.1px + 0.204vw), 11px);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: var(--tracking-widest-xl);
-  color: var(--color-powder);
+  color: var(--color-ivory);
 }
 
 .mapOverlayName {
@@ -441,9 +441,9 @@
 
 .mapOverlayAddress {
   margin-top: 8px;
-  font-size: clamp(10.4px, calc(9.5px + 0.241vw), 13px);
+  font-size: clamp(12px, calc(9.5px + 0.241vw), 13px);
   line-height: 1.6;
-  color: rgba(255, 255, 240, 0.7);
+  color: var(--color-ivory);
 }
 
 .mapOverlay > :global(a) {
@@ -454,10 +454,7 @@
   margin-top: 24px;
   display: flex;
   flex-direction: column;
-  gap: 2px;
-  border-radius: 16px;
-  overflow: hidden;
-  box-shadow: 0 16px 36px rgba(73, 42, 26, 0.2);
+  gap: 10px;
 }
 
 .otherBranchRow {
@@ -467,10 +464,10 @@
   flex-wrap: wrap;
   gap: 6px 24px;
   padding: 16px 24px;
-  border: 1px solid rgba(73, 42, 26, 0.18);
+  border-radius: 14px;
   background-color: var(--color-ivory-light);
-  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
-  color: var(--color-ink);
+  font-size: clamp(12px, calc(10.3px + 0.259vw), 14px);
+  color: var(--color-royal);
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 

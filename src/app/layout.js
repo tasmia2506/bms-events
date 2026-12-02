@@ -42,7 +42,7 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${oswald.variable} ${instrumentSerif.variable} ${dmSans.variable}`}>
+    <html lang="en" data-scroll-behavior="smooth" className={`${oswald.variable} ${instrumentSerif.variable} ${dmSans.variable}`}>
       <body>
         <LenisProvider>
           <QuoteModalProvider>

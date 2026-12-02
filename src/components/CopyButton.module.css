@@ -12,7 +12,7 @@
 }
 
 .value {
-  font-size: clamp(10.4px, calc(9.5px + 0.241vw), 13px);
+  font-size: clamp(12px, calc(9.5px + 0.241vw), 13px);
   color: var(--color-royal);
   overflow: hidden;
   text-overflow: ellipsis;

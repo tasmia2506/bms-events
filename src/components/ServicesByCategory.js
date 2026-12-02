@@ -99,7 +99,7 @@ export default function ServicesByCategory() {
             professional gatherings.
           </p>
         </div>
-        <Button to="/products" variant="lemon" pill icon="arrow-up-right">
+        <Button to="/products" variant="dark" pill icon="arrow-up-right">
           View All Categories
         </Button>
       </div>
@@ -138,7 +138,7 @@ export default function ServicesByCategory() {
             </div>
             <Button
               to={`/products/${category.slug}`}
-              variant="lemon"
+              variant="dark"
               size="compact"
               pill
               icon="arrow-up-right"

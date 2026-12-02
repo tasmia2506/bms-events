@@ -4,7 +4,7 @@
   justify-content: center;
   gap: 8px;
   white-space: nowrap;
-  font-size: clamp(9.6px, calc(8.8px + 0.222vw), 12px);
+  font-size: clamp(11px, calc(8.8px + 0.222vw), 12px);
   text-transform: uppercase;
   letter-spacing: var(--tracking-widest-xl);
   transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
@@ -35,25 +35,27 @@
 .solid {
   background-color: var(--color-ivory);
   color: var(--color-royal);
+  border-color: rgba(73, 42, 26, 0.25);
 }
 .solid:hover {
-  background-color: var(--color-ivory-dark);
+  opacity: 0.88;
 }
 
 .dark {
-  background-color: var(--color-royal);
+  background-color: var(--color-powder-dark);
   color: var(--color-ivory);
+  border-color: rgba(255, 255, 240, 0.4);
 }
 .dark:hover {
-  background-color: var(--color-royal-soft);
+  opacity: 0.88;
 }
 
 .outline {
-  border-color: var(--color-royal);
+  border-color: var(--color-powder-dark);
   color: var(--color-royal);
 }
 .outline:hover {
-  background-color: var(--color-royal);
+  background-color: var(--color-powder-dark);
   color: var(--color-ivory);
 }
 
@@ -70,33 +72,36 @@
   color: var(--color-royal);
 }
 .ghost:hover {
-  color: var(--color-royal-soft);
+  color: var(--color-royal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .ghostLight {
   color: var(--color-ivory);
 }
 .ghostLight:hover {
-  color: var(--color-powder);
+  color: var(--color-ivory);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .lemon {
-  background-color: var(--color-royal);
-  color: var(--color-ivory);
-  border-color: rgba(255, 255, 240, 0.45);
+  background-color: var(--color-ivory);
+  color: var(--color-royal);
+  border-color: rgba(73, 42, 26, 0.25);
 }
 .lemon:hover {
-  background-color: var(--color-powder-dark);
-  border-color: var(--color-powder-dark);
+  opacity: 0.88;
 }
 
 .outlineDark {
-  border-color: var(--color-ink);
-  color: var(--color-ink);
+  border-color: var(--color-powder-dark);
+  color: var(--color-royal);
   background-color: rgba(255, 255, 240, 0.7);
 }
 .outlineDark:hover {
-  background-color: var(--color-ink);
+  background-color: var(--color-powder-dark);
   color: var(--color-ivory);
 }
 

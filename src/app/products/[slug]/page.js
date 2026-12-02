@@ -1,6 +1,5 @@
 import { notFound } from "next/navigation"
 import Link from "next/link"
-import Image from "next/image"
 import { ArrowRight } from "lucide-react"
 import ProductCard from "@/components/ProductCard"
 import Button from "@/components/ui/Button"
@@ -31,8 +30,6 @@ export default async function CategoryPage({ params }) {
   return (
     <>
       <section className={styles.hero}>
-        <Image src={category.heroImage} alt={category.name} fill sizes="100vw" priority className={styles.heroImage} />
-        <div className={styles.overlay} />
         <div className={styles.heroInner}>
           <Link href="/products" className={styles.backLink}>
             <ArrowRight size={14} style={{ transform: "rotate(180deg)" }} />

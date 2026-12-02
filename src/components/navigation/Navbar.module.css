@@ -5,7 +5,13 @@
   right: 0;
   z-index: 100;
   background-color: var(--color-ivory);
-  box-shadow: 0 1px 0 rgba(73, 42, 26, 0.06);
+  box-shadow: none;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.headerTransparent {
+  background-color: transparent;
+  box-shadow: none;
 }
 
 .inner {
@@ -53,11 +59,12 @@
 }
 
 .logoSub {
-  margin-top: 3px;
-  font-size: clamp(9px, calc(6.6px + 0.167vw), 9px);
+  margin-top: 5px;
+  font-size: 10px;
+  font-weight: 500;
   text-transform: uppercase;
   letter-spacing: var(--tracking-widest-xl);
-  color: var(--color-ink);
+  color: var(--color-royal);
 }
 
 .nav {
@@ -85,7 +92,7 @@
   font-family: var(--font-sans);
   font-size: clamp(12px, calc(11.0px + 0.278vw), 15px);
   letter-spacing: 0.04em;
-  color: var(--color-ink);
+  color: var(--color-royal);
   opacity: 0.8;
 }
 
@@ -129,10 +136,10 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
+  font-size: clamp(12px, calc(10.3px + 0.259vw), 14px);
   font-weight: 500;
   white-space: nowrap;
-  color: var(--color-ink);
+  color: var(--color-royal);
 }
 
 .phoneLink svg {
@@ -220,7 +227,7 @@
   justify-content: space-between;
   gap: 12px;
   padding-bottom: 14px;
-  border-bottom: 1px solid rgba(73, 42, 26, 0.12);
+  border-bottom: none;
 }
 
 .megaColumnTitleLabel {
@@ -228,7 +235,7 @@
   align-items: center;
   gap: 8px;
   font-family: var(--font-display);
-  font-size: clamp(9.6px, calc(8.8px + 0.222vw), 12px);
+  font-size: clamp(11px, calc(8.8px + 0.222vw), 12px);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -244,7 +251,7 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: rgba(73, 42, 26, 0.45);
+  color: var(--color-royal);
   transition: color 0.2s ease;
 }
 
@@ -264,14 +271,14 @@
   gap: 12px;
   padding: 6px;
   border-radius: 10px;
-  font-size: clamp(10.8px, calc(9.9px + 0.250vw), 13.5px);
-  color: rgba(73, 42, 26, 0.7);
+  font-size: clamp(12px, calc(9.9px + 0.250vw), 13.5px);
+  color: var(--color-royal);
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .megaThumbItem:hover {
   background-color: var(--color-ivory);
-  color: var(--color-ink);
+  color: var(--color-royal);
 }
 
 .megaThumbIcon {
@@ -294,7 +301,7 @@
   padding: 24px 48px;
   background-color: var(--color-royal);
   color: var(--color-ivory);
-  font-size: clamp(10.8px, calc(9.9px + 0.250vw), 13.5px);
+  font-size: clamp(12px, calc(9.9px + 0.250vw), 13.5px);
 }
 
 .rentalSections {
@@ -323,14 +330,14 @@
   gap: 10px;
   padding: 6px 8px;
   border-radius: 8px;
-  color: rgba(73, 42, 26, 0.7);
-  font-size: clamp(10.4px, calc(9.5px + 0.241vw), 13px);
+  color: var(--color-royal);
+  font-size: clamp(12px, calc(9.5px + 0.241vw), 13px);
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .rentalProductLink:hover {
   background-color: var(--color-ivory);
-  color: var(--color-ink);
+  color: var(--color-royal);
 }
 
 .rentalProductThumb {

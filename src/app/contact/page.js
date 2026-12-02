@@ -133,7 +133,7 @@ export default function Contact() {
             href={toMapsHref(headOffice.mapsQuery)}
             target="_blank"
             rel="noopener noreferrer"
-            variant="lemon"
+            variant="dark"
             pill
             icon="arrow-up-right"
             className={styles.infoButton}

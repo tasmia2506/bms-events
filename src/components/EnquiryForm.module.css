@@ -23,13 +23,13 @@
   border: 1px solid rgba(73, 42, 26, 0.2);
   background-color: #fffff0;
   padding: 10px 14px;
-  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
+  font-size: clamp(12px, calc(10.3px + 0.259vw), 14px);
   color: var(--color-royal);
   font-family: var(--font-sans);
 }
 
 .input::placeholder {
-  color: rgba(73, 42, 26, 0.4);
+  color: rgba(73, 42, 26, 0.65);
 }
 
 .input:focus {
@@ -38,7 +38,7 @@
 }
 
 .selectPlaceholder {
-  color: rgba(73, 42, 26, 0.4);
+  color: rgba(73, 42, 26, 0.65);
 }
 
 .chevron {
@@ -47,18 +47,18 @@
   top: 50%;
   transform: translateY(-50%);
   pointer-events: none;
-  color: rgba(73, 42, 26, 0.5);
+  color: var(--color-royal);
 }
 
 .error {
   margin-top: 4px;
-  font-size: clamp(9.6px, calc(8.8px + 0.222vw), 12px);
+  font-size: clamp(11px, calc(8.8px + 0.222vw), 12px);
   color: #c0392b;
 }
 
 .submitError {
   grid-column: 1 / -1;
-  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
+  font-size: clamp(12px, calc(10.3px + 0.259vw), 14px);
   color: #c0392b;
 }
 
@@ -84,8 +84,8 @@
 
 .successText {
   margin-top: 12px;
-  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
-  color: rgba(73, 42, 26, 0.7);
+  font-size: clamp(12px, calc(10.3px + 0.259vw), 14px);
+  color: var(--color-royal);
 }
 
 .successAction {

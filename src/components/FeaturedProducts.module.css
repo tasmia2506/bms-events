@@ -42,7 +42,7 @@
   margin-top: 8px;
   font-size: clamp(22px, 2.00vw + 0.4rem, 36px);
   line-height: 1.1;
-  color: var(--color-sapphire);
+  color: var(--color-royal);
 }
 
 @media (min-width: 768px) {
@@ -53,8 +53,8 @@
 
 .lead {
   margin-top: 8px;
-  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
-  color: rgba(73, 42, 26, 0.6);
+  font-size: clamp(12px, calc(10.3px + 0.259vw), 14px);
+  color: var(--color-royal);
 }
 
 .carouselWrap {
@@ -91,7 +91,7 @@
 
 .navButton:active {
   background-color: var(--color-powder);
-  color: var(--color-ink);
+  color: var(--color-royal);
   transform: translateY(-50%) scale(0.94);
 }
 
@@ -212,11 +212,11 @@
   border-radius: 999px;
   border: 1px solid transparent;
   background-color: var(--color-powder);
-  font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
+  font-size: clamp(11px, calc(8.1px + 0.204vw), 11px);
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: var(--color-ink);
+  color: var(--color-royal);
   text-decoration: none;
   transition: background-color 0.2s ease, color 0.2s ease;
 }

@@ -57,7 +57,7 @@
 .lead {
   margin: 8px 0 16px;
   text-align: center;
-  font-size: clamp(10.8px, calc(9.9px + 0.25vw), 13.5px);
+  font-size: clamp(12px, calc(9.9px + 0.25vw), 13.5px);
   line-height: 1.6;
-  color: rgba(73, 42, 26, 0.7);
+  color: var(--color-royal);
 }

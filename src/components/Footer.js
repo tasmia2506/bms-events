@@ -1,18 +1,23 @@
 import Link from "next/link"
-import { business, branches, primaryContact, primaryWhatsApp, toTelHref, toWhatsAppHref, yearsOfExperience } from "@/lib/business"
+import Image from "next/image"
+import { Phone, Mail, MapPin } from "lucide-react"
+import { business, branches, primaryContact, primaryWhatsApp, toMapsHref, toTelHref, toWhatsAppHref } from "@/lib/business"
 import { categories } from "@/data/products"
 import CopyrightYear from "./CopyrightYear"
+import WhatsAppIcon from "./icons/WhatsAppIcon"
+import { QuoteButton } from "./QuoteModal"
+import MapEmbed from "./MapEmbed"
 import styles from "./Footer.module.css"
 
 const navLinks = [
   { to: "/", label: "Home" },
-  { to: "/about", label: "About" },
+  { to: "/about", label: "About Us" },
   { to: "/services", label: "Services" },
-  { to: "/products", label: "Rentals" },
+  { to: "/products", label: "Rental Collection" },
   { to: "/our-work", label: "Gallery" },
-  { to: "/#reviews", label: "Reviews" },
+  { to: "/#reviews", label: "Customer Reviews" },
   { to: "/#faq", label: "FAQ" },
-  { to: "/contact", label: "Contact" },
+  { to: "/contact", label: "Contact Us" },
 ]
 
 const headOffice = branches[0]
@@ -22,17 +27,38 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className={styles.grid}>
         <div className={styles.brandCol}>
-          <p className={styles.brandName}>{business.name}</p>
-          <p className={styles.brandTagline}>{business.tagline}</p>
-          <p className={styles.brandMeta}>
-            Event Infrastructure &amp; Rentals
-            <br />
-            Bengaluru, Karnataka
+          <Link href="/" className={styles.brandLink}>
+            <Image src="/images/logo/bms-logo.webp" alt="" width={52} height={52} className={styles.logoMark} />
+            <span className={styles.brandText}>
+              <span className={styles.brandName}>BMS</span>
+              <span className={styles.brandSub}>Tent House</span>
+            </span>
+          </Link>
+          <p className={styles.brandTagline}>
+            Event infrastructure &amp; rentals for weddings, corporate events and celebrations across Bengaluru.{" "}
+            {business.tagline}
           </p>
+          <div className={styles.socials}>
+            <a href={toTelHref(primaryContact.phone)} aria-label="Call us" className={styles.socialBtn}>
+              <Phone size={18} />
+            </a>
+            <a
+              href={toWhatsAppHref(primaryWhatsApp, "Hello BMS Tent House, I would like to enquire about your rental products.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp us"
+              className={styles.socialBtn}
+            >
+              <WhatsAppIcon size={18} />
+            </a>
+            <a href={`mailto:${business.email}`} aria-label="Email us" className={styles.socialBtn}>
+              <Mail size={18} />
+            </a>
+          </div>
         </div>
 
         <div className={styles.col}>
-          <p className={styles.colTitle}>Navigation</p>
+          <p className={styles.colTitle}>Company</p>
           {navLinks.map((link) => (
             <Link key={link.label} href={link.to}>
               {link.label}
@@ -50,47 +76,45 @@ export default function Footer() {
         </div>
 
         <div className={styles.col}>
-          <p className={styles.colTitle}>Business Information</p>
-          <p className={styles.infoLine}>
-            <span className={styles.infoLabel}>Legal Entity:</span> {business.legalUnit}
+          <p className={styles.colTitle}>Contact</p>
+          <a href={toTelHref(primaryContact.phone)} className={styles.contactLine}>
+            <Phone size={16} />
+            +91 {primaryContact.phone}
+          </a>
+          <a href={`mailto:${business.email}`} className={styles.contactLine}>
+            <Mail size={16} />
+            {business.email}
+          </a>
+          <p className={`${styles.contactLine} ${styles.addressLine}`}>
+            <MapPin size={16} />
+            <span>{headOffice.address}</span>
           </p>
-          <p className={styles.infoLine}>
-            <span className={styles.infoLabel}>Head Office:</span> {headOffice.address}
-          </p>
-          <p className={styles.infoLine}>
-            <span className={styles.infoLabel}>Experience:</span> {yearsOfExperience} Years
-          </p>
+          <a href={toMapsHref(headOffice.mapsQuery)} target="_blank" rel="noopener noreferrer" className={styles.mapsLink}>
+            View on Google Maps
+          </a>
+          <div className={styles.mapWrap}>
+            <MapEmbed query={headOffice.mapsQuery} title={`Map for ${headOffice.name}`} />
+          </div>
+          <QuoteButton variant="ghost-light" size="link" icon="arrow-right" className={styles.enquiryLink}>
+            Send Custom Enquiry
+          </QuoteButton>
         </div>
-      </div>
-
-      <div className={styles.contactRow}>
-        <a href={toTelHref(primaryContact.phone)}>Call Us</a>
-        <span aria-hidden="true">&middot;</span>
-        <a
-          href={toWhatsAppHref(primaryWhatsApp, "Hello BMS Tent House, I would like to enquire about your rental products.")}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          WhatsApp Us
-        </a>
       </div>
 
       <div className={styles.legalRow}>
         <p>
           © <CopyrightYear /> {business.name}. All rights reserved.
-          <Link href="/terms" className={styles.legalInlineLink}>
-            Terms &amp; Conditions
-          </Link>
         </p>
         <div className={styles.legalLinks}>
           <Link href="/locations">Our Locations</Link>
           <Link href="/privacy-policy">Privacy Policy</Link>
+          <Link href="/terms">Terms &amp; Conditions</Link>
         </div>
       </div>
 
       <div className={styles.creditRow}>
         <a href="https://naazailabs.com" target="_blank" rel="noopener noreferrer">
-          Designed &amp; developed by <span className={styles.creditBrand}>naazailabs.com</span>
+          Designed &amp; Developed by <span className={styles.creditBrand}>NAAZAILABS</span>
         </a>
       </div>
     </footer>

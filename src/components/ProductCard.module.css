@@ -57,7 +57,7 @@
   font-size: clamp(9px, calc(7.3px + 0.185vw), 10px);
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: #fffff0;
+  color: var(--color-ivory);
 }
 
 .body {
@@ -65,7 +65,7 @@
   flex-direction: column;
   gap: 6px;
   padding: 18px 18px 20px;
-  border-top: 1px solid #fffff0;
+  border-top: none;
 }
 
 .category {
@@ -74,7 +74,7 @@
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #91674d;
+  color: var(--color-royal);
 }
 
 .name {
@@ -83,7 +83,7 @@
   font-weight: 500;
   text-transform: none;
   letter-spacing: 0;
-  color: #492a1a;
+  color: var(--color-royal);
 }
 
 .action {
@@ -92,13 +92,13 @@
   align-items: center;
   gap: 4px;
   font-family: var(--font-sans);
-  font-size: clamp(9.6px, calc(8.8px + 0.222vw), 12px);
+  font-size: clamp(11px, calc(8.8px + 0.222vw), 12px);
   font-weight: 500;
-  color: #91674d;
+  color: var(--color-royal);
   transition: gap 0.25s ease, color 0.25s ease;
 }
 
 .card:hover .action {
   gap: 8px;
-  color: #492a1a;
+  color: var(--color-royal);
 }

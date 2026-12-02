@@ -8,7 +8,7 @@
 .script {
   font-size: clamp(20px, 1.78vw + 0.4rem, 32px);
   line-height: 1;
-  color: var(--color-powder);
+  color: var(--color-ivory);
 }
 
 .heading {
@@ -72,7 +72,7 @@
   padding: 6px 14px;
   border-radius: 999px;
   background-color: var(--color-ivory-dark);
-  font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
+  font-size: clamp(11px, calc(8.1px + 0.204vw), 11px);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -82,7 +82,7 @@
 .cardTitle {
   margin-top: 16px;
   font-size: clamp(17px, 1.56vw + 0.4rem, 28px);
-  color: var(--color-ink);
+  color: var(--color-royal);
 }
 
 @media (min-width: 768px) {
@@ -94,9 +94,9 @@
 .cardDescription {
   margin-top: 14px;
   max-width: 480px;
-  font-size: clamp(11.6px, calc(10.6px + 0.269vw), 14.5px);
+  font-size: clamp(12px, calc(10.6px + 0.269vw), 14.5px);
   line-height: 1.7;
-  color: rgba(73, 42, 26, 0.65);
+  color: var(--color-royal);
 }
 
 .cardBullets {
@@ -111,8 +111,8 @@
 .cardBullets li {
   position: relative;
   padding-left: 18px;
-  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
-  color: rgba(73, 42, 26, 0.75);
+  font-size: clamp(12px, calc(10.3px + 0.259vw), 14px);
+  color: var(--color-royal);
 }
 
 .cardBullets li::before {
@@ -131,7 +131,7 @@
   align-items: center;
   gap: 6px;
   margin-top: 24px;
-  font-size: clamp(10.4px, calc(9.5px + 0.241vw), 13px);
+  font-size: clamp(12px, calc(9.5px + 0.241vw), 13px);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -139,7 +139,7 @@
 }
 
 .cardCta:hover {
-  color: var(--color-royal-soft);
+  color: var(--color-royal);
 }
 
 .contactStrip {
@@ -157,11 +157,11 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
+  font-size: clamp(12px, calc(10.3px + 0.259vw), 14px);
   font-weight: 600;
   color: var(--color-royal);
 }
 
 .contactItem:hover {
-  color: var(--color-royal-soft);
+  color: var(--color-royal);
 }

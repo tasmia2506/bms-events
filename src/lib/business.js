@@ -4,7 +4,6 @@
 
 export const business = {
   name: "BMS Tent House",
-  legalUnit: "Eventwala — A Unit of BMS Tent House",
   tagline: "Making Every Event Memorable.",
   website: "www.bmstenthouse.in",
   email: "bmstenthouse01@gmail.com",
@@ -37,10 +36,10 @@ export const branches = [
     id: "bommanahalli",
     name: "Head Office — Bommanahalli",
     isHeadOffice: true,
-    address: "Bommanahalli, Bengaluru — full address available on request",
-    addressVerified: false,
+    address: "222, BMS Akbar Rd, Virat Nagar, Bommanahalli, Bengaluru, Karnataka 560068",
+    addressVerified: true,
     phone: primaryContact.phone,
-    mapsQuery: "BMS Tent House, Bommanahalli, Bengaluru",
+    mapsQuery: "222, BMS Akbar Rd, Virat Nagar, Bommanahalli, Bengaluru, Karnataka 560068",
   },
   {
     id: "electronic-city",

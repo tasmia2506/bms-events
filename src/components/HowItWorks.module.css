@@ -26,7 +26,7 @@
 .posterScript {
   margin: 6px 0 0 20px;
   font-size: clamp(42px, 3.78vw + 0.4rem, 68px);
-  color: var(--color-powder);
+  color: var(--color-ivory);
 }
 
 @media (min-width: 900px) {
@@ -95,7 +95,7 @@
 .eyebrow {
   font-size: clamp(19px, 1.67vw + 0.4rem, 30px);
   line-height: 1;
-  color: var(--color-powder);
+  color: var(--color-ivory);
 }
 
 .heading {
@@ -115,9 +115,9 @@
 .lead {
   margin-top: 10px;
   padding-bottom: 20px;
-  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
-  color: rgba(73, 42, 26, 0.6);
-  border-bottom: 1px solid rgba(73, 42, 26, 0.12);
+  font-size: clamp(12px, calc(10.3px + 0.259vw), 14px);
+  color: var(--color-royal);
+  border-bottom: none;
 }
 
 .steps {
@@ -131,7 +131,7 @@
   align-items: baseline;
   gap: 12px;
   padding: 16px 0;
-  border-bottom: 1px solid rgba(73, 42, 26, 0.1);
+  border-bottom: none;
 }
 
 .step:first-child {
@@ -146,14 +146,14 @@
 .stepNumber {
   flex-shrink: 0;
   font-family: var(--font-display);
-  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
+  font-size: clamp(12px, calc(10.3px + 0.259vw), 14px);
   font-weight: 700;
-  color: var(--color-powder);
+  color: var(--color-royal);
 }
 
 .stepTitle {
   font-family: var(--font-display);
-  font-size: clamp(10.4px, calc(9.5px + 0.241vw), 13px);
+  font-size: clamp(12px, calc(9.5px + 0.241vw), 13px);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -162,7 +162,7 @@
 
 .stepSubtitle {
   margin-top: 2px;
-  font-size: clamp(10px, calc(9.2px + 0.231vw), 12.5px);
+  font-size: clamp(11px, calc(9.2px + 0.231vw), 12.5px);
   line-height: 1.5;
-  color: rgba(73, 42, 26, 0.55);
+  color: var(--color-royal);
 }

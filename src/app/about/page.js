@@ -1,5 +1,6 @@
 import Image from "next/image"
 import Button from "@/components/ui/Button"
+import FieldVideos from "@/components/FieldVideos"
 import { business, branches, contacts, yearsOfExperience } from "@/lib/business"
 import styles from "./page.module.css"
 
@@ -37,7 +38,7 @@ export default function About() {
       <section className={styles.hero}>
         <div className={styles.heroBg}>
           <Image
-            src="/images/backgrounds/contact-floral-dark.jpg"
+            src="/images/backgrounds/contact-page-background.webp"
             alt=""
             aria-hidden="true"
             fill
@@ -96,8 +97,8 @@ export default function About() {
       <section className={styles.splitSection}>
         <div className={styles.splitImageWrap}>
           <Image
-            src="/images/about/split-table.jpg"
-            alt="Pink and green table setting by BMS Tent House"
+            src="/images/about/split-table.webp"
+            alt="Elegant table setting with ivory florals and mocha napkins by BMS Tent House"
             fill
             sizes="(min-width: 768px) 45vw, 100vw"
             className={styles.splitImage}
@@ -113,6 +114,8 @@ export default function About() {
           </Button>
         </div>
       </section>
+
+      <FieldVideos />
 
       <section className={styles.principlesSection}>
         <div className={styles.principlesInner}>

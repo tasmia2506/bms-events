@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react"
 import Link from "next/link"
+import { usePathname } from "next/navigation"
 import Image from "next/image"
 import gsap from "gsap"
 import { Phone, LayoutGrid, ArrowUpRight } from "lucide-react"
@@ -34,6 +35,20 @@ const navLinks = [
 export default function Navbar() {
   const [openMenu, setOpenMenu] = useState(null) // "services" | "rentals" | null
   const [mobileOpen, setMobileOpen] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
+  // The rental dropdown holds ~40 thumbnails — only mount them after first use.
+  const [rentalsSeen, setRentalsSeen] = useState(false)
+  const pathname = usePathname()
+  const isHome = pathname === "/"
+  // Landing page: nav blends into the hero until the page is scrolled.
+  const transparent = isHome && !scrolled && !openMenu && !mobileOpen
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24)
+    onScroll()
+    window.addEventListener("scroll", onScroll, { passive: true })
+    return () => window.removeEventListener("scroll", onScroll)
+  }, [])
 
   const headerRef = useRef(null)
   const megaRef = useRef(null)
@@ -74,6 +89,7 @@ export default function Navbar() {
   const handleEnter = (menu, ref) => {
     window.clearTimeout(closeTimeout.current)
     setOpenMenu(menu)
+    if (menu === "rentals") setRentalsSeen(true)
     animatePanel(ref, true)
   }
 
@@ -86,7 +102,7 @@ export default function Navbar() {
 
   return (
     <>
-      <header ref={headerRef} className={styles.header}>
+      <header ref={headerRef} className={`${styles.header} ${transparent ? styles.headerTransparent : ""}`}>
         <div className={styles.inner}>
           <Link href="/" className={styles.logo}>
             <Image src="/images/logo/bms-logo.webp" alt="" width={40} height={40} className={styles.logoMark} />
@@ -167,7 +183,7 @@ export default function Navbar() {
                       <col.icon size={15} />
                       <span>{col.title}</span>
                     </span>
-                    <Link href="/products/all" className={styles.exploreAll}>
+                    <Link href="/services" className={styles.exploreAll}>
                       Explore All
                       <ArrowUpRight size={12} />
                     </Link>
@@ -226,7 +242,7 @@ export default function Navbar() {
                       </Link>
                     </div>
                     <div className={styles.rentalProductGrid}>
-                      {groupCategories.flatMap((cat) =>
+                      {rentalsSeen && groupCategories.flatMap((cat) =>
                         cat.products.map((product) => (
                           <Link
                             key={`${cat.slug}-${product.name}`}

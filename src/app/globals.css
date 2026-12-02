@@ -34,7 +34,7 @@ html {
 body {
   margin: 0;
   background-color: var(--color-ivory);
-  color: var(--color-ink);
+  color: var(--color-royal);
   font-family: var(--font-sans);
   font-weight: 300;
   letter-spacing: 0.04em;
@@ -75,10 +75,9 @@ img {
   text-transform: none;
   letter-spacing: 0;
   font-weight: 400;
-  color: var(--color-powder-dark) !important;
   font-size: 2.8em !important;
-  line-height: 0.85 !important;
-  margin-bottom: -10px !important;
+  line-height: 1 !important;
+  margin-bottom: 4px !important;
 }
 
 .tracking-xl {
@@ -110,3 +109,7 @@ img, video, svg, iframe {
 h1 { font-size: clamp(34px, 5.5vw, 76px); line-height: 1.08; }
 h2 { font-size: clamp(26px, 3.6vw, 48px); line-height: 1.12; }
 h3 { font-size: clamp(20px, 2.2vw, 30px); line-height: 1.2; }
+
+:where(.script) {
+  color: var(--color-royal);
+}

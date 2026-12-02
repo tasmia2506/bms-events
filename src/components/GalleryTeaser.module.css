@@ -25,13 +25,13 @@
 }
 
 .accent {
-  color: var(--color-powder);
+  color: var(--color-ivory);
 }
 
 .heading {
   margin-top: 8px;
   font-size: clamp(19px, 1.67vw + 0.4rem, 30px);
-  color: var(--color-sapphire);
+  color: var(--color-royal);
 }
 
 @media (min-width: 1024px) {

@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Large original videos (compressed versions live in public/videos)
+public/images/*.mp4

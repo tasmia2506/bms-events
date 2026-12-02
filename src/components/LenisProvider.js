@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect } from "react"
+import { usePathname } from "next/navigation"
 import { ReactLenis, useLenis } from "lenis/react"
 import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
@@ -26,6 +27,13 @@ function LenisTicker() {
 
     return () => gsap.ticker.remove(update)
   }, [lenis])
+
+  // New page → start at the top instantly (no slow smooth-scroll back up).
+  const pathname = usePathname()
+  useEffect(() => {
+    if (!lenis || window.location.hash) return
+    lenis.scrollTo(0, { immediate: true, force: true })
+  }, [pathname, lenis])
 
   return null
 }
