@@ -4,6 +4,7 @@ import Image from "next/image"
 import { ArrowRight } from "lucide-react"
 import ProductCard from "@/components/ProductCard"
 import Button from "@/components/ui/Button"
+import { QuoteButton } from "@/components/QuoteModal"
 import { categories, getCategory } from "@/data/products"
 import { primaryWhatsApp, toWhatsAppHref } from "@/lib/business"
 import styles from "./page.module.css"
@@ -64,9 +65,9 @@ export default async function CategoryPage({ params }) {
               >
                 Enquire on WhatsApp
               </Button>
-              <Button to="/contact" variant="outline-light">
+              <QuoteButton variant="outline-light">
                 Request a Quote
-              </Button>
+              </QuoteButton>
             </div>
           </div>
         </div>

@@ -11,7 +11,7 @@
 }
 
 .outline {
-  border-color: rgba(61, 38, 32, 0.3);
+  border-color: rgba(73, 42, 26, 0.3);
   color: var(--color-royal);
 }
 
@@ -22,7 +22,7 @@
 }
 
 .light {
-  border-color: rgba(244, 239, 228, 0.5);
+  border-color: rgba(255, 255, 240, 0.5);
   color: var(--color-ivory);
 }
 

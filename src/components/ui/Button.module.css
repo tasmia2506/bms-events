@@ -58,12 +58,12 @@
 }
 
 .outlineLight {
-  border-color: rgba(244, 239, 228, 0.6);
+  border-color: rgba(255, 255, 240, 0.6);
   color: var(--color-ivory);
 }
 .outlineLight:hover {
   border-color: var(--color-ivory);
-  background-color: rgba(244, 239, 228, 0.1);
+  background-color: rgba(255, 255, 240, 0.1);
 }
 
 .ghost {
@@ -81,17 +81,19 @@
 }
 
 .lemon {
-  background-color: var(--color-powder);
-  color: var(--color-ink);
+  background-color: var(--color-royal);
+  color: var(--color-ivory);
+  border-color: rgba(255, 255, 240, 0.45);
 }
 .lemon:hover {
   background-color: var(--color-powder-dark);
+  border-color: var(--color-powder-dark);
 }
 
 .outlineDark {
   border-color: var(--color-ink);
   color: var(--color-ink);
-  background-color: rgba(250, 247, 240, 0.7);
+  background-color: rgba(255, 255, 240, 0.7);
 }
 .outlineDark:hover {
   background-color: var(--color-ink);
@@ -105,9 +107,9 @@
   width: 28px;
   height: 28px;
   border-radius: 999px;
-  background-color: rgba(61, 38, 32, 0.1);
+  background-color: rgba(73, 42, 26, 0.1);
 }
 
 .outlineLight .whatsappChip {
-  background-color: rgba(244, 239, 228, 0.15);
+  background-color: rgba(255, 255, 240, 0.15);
 }

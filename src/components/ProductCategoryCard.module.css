@@ -2,8 +2,8 @@
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  border: 1px solid rgba(61, 38, 32, 0.1);
-  background-color: #fff;
+  border: 1px solid rgba(73, 42, 26, 0.1);
+  background-color: #fffff0;
 }
 
 .imageWrap {
@@ -45,7 +45,7 @@
   flex: 1;
   font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
   line-height: 1.6;
-  color: rgba(61, 38, 32, 0.65);
+  color: rgba(73, 42, 26, 0.65);
 }
 
 .actions {

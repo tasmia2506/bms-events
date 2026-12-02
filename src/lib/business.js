@@ -7,7 +7,7 @@ export const business = {
   legalUnit: "Eventwala — A Unit of BMS Tent House",
   tagline: "Making Every Event Memorable.",
   website: "www.bmstenthouse.in",
-  email: "bmstenthouse@gmail.com",
+  email: "bmstenthouse01@gmail.com",
   catalogueUrl: "/catalogue/bms-tent-house-catalogue.pdf",
   // Not yet supplied — set this once the Google Business Profile URL is confirmed.
   // Until then, no rating/review count is shown anywhere on the site.

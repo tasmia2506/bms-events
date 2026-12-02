@@ -190,18 +190,10 @@ export default function Contact() {
 
         <div className={styles.otherBranches}>
           {branches.slice(1).map((b) => (
-            <a
-              key={b.id}
-              href={toMapsHref(b.mapsQuery)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={styles.otherBranchRow}
-            >
+            <div key={b.id} className={styles.otherBranchRow}>
               <span>{b.name}</span>
-              <span className={styles.otherBranchArrow} aria-hidden="true">
-                ↗
-              </span>
-            </a>
+              <span>{b.address.replace(" — full address available on request", "")}</span>
+            </div>
           ))}
         </div>
       </section>

@@ -23,9 +23,11 @@ export default function LocationCard({ branch }) {
         <Button href={toTelHref(branch.phone)} variant="outline" size="compact">
           {branch.phone}
         </Button>
-        <Button href={toMapsHref(branch.mapsQuery)} target="_blank" rel="noopener noreferrer" variant="dark" size="compact" icon="arrow-up-right">
-          Get Directions
-        </Button>
+        {branch.isHeadOffice && (
+          <Button href={toMapsHref(branch.mapsQuery)} target="_blank" rel="noopener noreferrer" variant="dark" size="compact" icon="arrow-up-right">
+            Get Directions
+          </Button>
+        )}
       </div>
     </div>
   )

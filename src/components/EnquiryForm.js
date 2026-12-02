@@ -134,7 +134,7 @@ export default function EnquiryForm() {
         <input className={styles.input} placeholder="Approximate Guest Count" value={form.guestCount} onChange={update("guestCount")} inputMode="numeric" />
       </div>
       <div className={`${styles.field} ${styles.span2}`}>
-        <textarea className={styles.input} placeholder="Additional Requirements" rows={4} value={form.requirements} onChange={update("requirements")} />
+        <textarea className={styles.input} placeholder="Additional Requirements" rows={3} value={form.requirements} onChange={update("requirements")} />
       </div>
 
       {status === "error" && (

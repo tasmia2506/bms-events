@@ -44,7 +44,7 @@
   margin-top: 8px;
   max-width: 420px;
   font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
-  color: rgba(61, 38, 32, 0.6);
+  color: rgba(73, 42, 26, 0.6);
 }
 
 .grid {
@@ -95,7 +95,7 @@
   inset: 0;
   border-radius: 18px;
   overflow: hidden;
-  box-shadow: 0 16px 30px rgba(23, 20, 15, 0.1);
+  box-shadow: 0 16px 30px rgba(73, 42, 26, 0.1);
 }
 
 .tileYearBadge {
@@ -105,7 +105,7 @@
   z-index: 2;
   padding: 4px 11px;
   border-radius: 999px;
-  background-color: rgba(23, 20, 15, 0.55);
+  background-color: rgba(73, 42, 26, 0.55);
   backdrop-filter: blur(4px);
   font-family: var(--font-display);
   font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
@@ -126,7 +126,7 @@
   border-radius: 999px;
   background-color: var(--color-ivory-light);
   color: var(--color-royal);
-  box-shadow: 0 6px 14px rgba(23, 20, 15, 0.18);
+  box-shadow: 0 6px 14px rgba(73, 42, 26, 0.18);
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
@@ -158,7 +158,7 @@
   max-width: 34ch;
   font-size: clamp(10.4px, calc(9.5px + 0.241vw), 13px);
   line-height: 1.5;
-  color: rgba(23, 20, 15, 0.6);
+  color: rgba(73, 42, 26, 0.6);
 }
 
 .tileTags {

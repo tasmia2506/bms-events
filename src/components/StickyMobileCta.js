@@ -1,10 +1,13 @@
-import Link from "next/link"
+"use client"
+
 import { Phone, ArrowUpRight } from "lucide-react"
 import { primaryWhatsApp, toTelHref, toWhatsAppHref } from "@/lib/business"
+import { useQuoteModal } from "./QuoteModal"
 import WhatsAppIcon from "./icons/WhatsAppIcon"
 import styles from "./StickyMobileCta.module.css"
 
 export default function StickyMobileCta() {
+  const { openQuote } = useQuoteModal()
   return (
     <div className={styles.bar}>
       <a href={toTelHref(primaryWhatsApp)} className={styles.item}>
@@ -20,10 +23,10 @@ export default function StickyMobileCta() {
         <WhatsAppIcon size={16} />
         <span className={styles.label}>WhatsApp</span>
       </a>
-      <Link href="/contact" className={`${styles.item} ${styles.itemDark}`}>
+      <button type="button" onClick={openQuote} className={`${styles.item} ${styles.itemDark}`}>
         <ArrowUpRight size={16} />
         <span className={styles.label}>Get a Quote</span>
-      </Link>
+      </button>
     </div>
   )
 }

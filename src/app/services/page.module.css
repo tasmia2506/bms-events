@@ -1,6 +1,6 @@
 .hero {
   background-color: var(--color-royal);
-  background-image: linear-gradient(135deg, rgba(61, 38, 32, 0.9) 0%, rgba(44, 26, 22, 0.88) 55%, rgba(244, 239, 228, 0.55) 100%);
+  background-image: linear-gradient(135deg, rgba(73, 42, 26, 0.9) 0%, rgba(73, 42, 26, 0.88) 55%, rgba(255, 255, 240, 0.55) 100%);
   padding: 176px 40px 72px;
   text-align: center;
 }
@@ -96,7 +96,7 @@
   max-width: 480px;
   font-size: clamp(11.6px, calc(10.6px + 0.269vw), 14.5px);
   line-height: 1.7;
-  color: rgba(23, 20, 15, 0.65);
+  color: rgba(73, 42, 26, 0.65);
 }
 
 .cardBullets {
@@ -112,7 +112,7 @@
   position: relative;
   padding-left: 18px;
   font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
-  color: rgba(23, 20, 15, 0.75);
+  color: rgba(73, 42, 26, 0.75);
 }
 
 .cardBullets li::before {

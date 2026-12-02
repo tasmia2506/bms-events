@@ -18,7 +18,7 @@
   border-radius: 999px;
   background-color: var(--color-ink);
   color: var(--color-ivory);
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 6px 16px rgba(73, 42, 26, 0.25);
   transition: background-color 0.2s ease;
 }
 
@@ -53,7 +53,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(23, 8, 15, 0.75) 0%, rgba(23, 8, 15, 0.55) 50%, rgba(23, 8, 15, 0.82) 100%);
+  background: linear-gradient(180deg, rgba(73, 42, 26, 0.75) 0%, rgba(73, 42, 26, 0.55) 50%, rgba(73, 42, 26, 0.82) 100%);
 }
 
 .heroContent {
@@ -64,11 +64,11 @@
 .heroHeading {
   font-size: clamp(35px, 3.11vw + 0.4rem, 56px);
   letter-spacing: 0.02em;
-  background: linear-gradient(135deg, rgba(244, 239, 228, 0.95) 0%, rgba(244, 239, 228, 0.9) 70%);
+  background: linear-gradient(135deg, rgba(255, 255, 240, 0.95) 0%, rgba(255, 255, 240, 0.9) 70%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 6px 24px rgba(23, 8, 15, 0.45));
+  filter: drop-shadow(0 6px 24px rgba(73, 42, 26, 0.45));
 }
 
 @media (min-width: 768px) {
@@ -82,7 +82,7 @@
   font-size: clamp(10.4px, calc(9.5px + 0.241vw), 13px);
   text-transform: uppercase;
   letter-spacing: var(--tracking-widest-xl);
-  color: rgba(244, 239, 228, 0.8);
+  color: rgba(255, 255, 240, 0.8);
 }
 
 .heroThumb {
@@ -96,7 +96,7 @@
   aspect-ratio: 1 / 1;
   overflow: hidden;
   border-radius: 16px;
-  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 30px 60px rgba(73, 42, 26, 0.4);
 }
 
 @media (min-width: 768px) {
@@ -127,7 +127,7 @@
   font-size: clamp(9.6px, calc(8.8px + 0.222vw), 12px);
   text-transform: uppercase;
   letter-spacing: var(--tracking-widest-xl);
-  color: rgba(61, 38, 32, 0.6);
+  color: rgba(73, 42, 26, 0.6);
 }
 
 .introHeading {
@@ -164,7 +164,7 @@
 .introText {
   font-size: clamp(11.6px, calc(10.6px + 0.269vw), 14.5px);
   line-height: 1.7;
-  color: rgba(23, 20, 15, 0.65);
+  color: rgba(73, 42, 26, 0.65);
 }
 
 .statsRow {
@@ -184,14 +184,14 @@
   font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: rgba(61, 38, 32, 0.55);
+  color: rgba(73, 42, 26, 0.55);
 }
 
 .venuesNote {
   margin-top: 40px;
   font-size: clamp(10px, calc(9.2px + 0.231vw), 12.5px);
   line-height: 1.6;
-  color: rgba(23, 20, 15, 0.45);
+  color: rgba(73, 42, 26, 0.45);
 }
 
 .splitSection {
@@ -217,7 +217,7 @@
   aspect-ratio: 4 / 5;
   overflow: hidden;
   border-radius: 20px;
-  box-shadow: 0 30px 60px rgba(23, 20, 15, 0.25);
+  box-shadow: 0 30px 60px rgba(73, 42, 26, 0.25);
 }
 
 .splitImage {
@@ -286,7 +286,7 @@
 .principlesLead {
   font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
   line-height: 1.6;
-  color: rgba(244, 239, 228, 0.7);
+  color: rgba(255, 255, 240, 0.7);
 }
 
 .principlesGrid {
@@ -317,7 +317,7 @@
   margin-top: 10px;
   font-size: clamp(10.8px, calc(9.9px + 0.250vw), 13.5px);
   line-height: 1.6;
-  color: rgba(244, 239, 228, 0.65);
+  color: rgba(255, 255, 240, 0.65);
 }
 
 .leadershipSection {
@@ -358,8 +358,8 @@
 }
 
 .leadershipCard {
-  border: 1px solid rgba(61, 38, 32, 0.1);
-  background: linear-gradient(135deg, var(--color-powder) 0%, rgba(244, 239, 228, 0.85) 100%);
+  border: 1px solid rgba(73, 42, 26, 0.1);
+  background: linear-gradient(135deg, var(--color-powder) 0%, rgba(255, 255, 240, 0.85) 100%);
   padding: 32px;
 }
 

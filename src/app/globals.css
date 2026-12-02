@@ -1,18 +1,18 @@
 :root {
-  /* Brand palette — Vanilla Ice (#F4EFE4) and Vintage Sisters (#3D2620).
-     Royal/sapphire are cocoa shades; powder is the ivory accent used on
-     cocoa surfaces; powder-dark is a warm mocha for accents on ivory. */
-  --color-royal: #3d2620;
-  --color-royal-soft: #2c1a16;
-  --color-powder: #f4efe4;
-  --color-powder-dark: #8a6a5c;
+  /* Brand palette — three colours:
+     Ivory #FFFFF0, Mocha Brown #91674D, Deep Cocoa #492A1A.
+     All tokens below alias one of these three. */
+  --color-royal: #492a1a;
+  --color-royal-soft: #492a1a;
+  --color-powder: #fffff0;
+  --color-powder-dark: #91674d;
   /* Slightly lighter cocoa — a softer secondary heading tone. */
-  --color-sapphire: #54362d;
-  --color-olive: #8a7a66;
-  --color-ink: #2a1814;
-  --color-ivory: #f4efe4;
-  --color-ivory-light: #faf7f0;
-  --color-ivory-dark: #e4dccb;
+  --color-sapphire: #492a1a;
+  --color-olive: #91674d;
+  --color-ink: #492a1a;
+  --color-ivory: #fffff0;
+  --color-ivory-light: #fffff0;
+  --color-ivory-dark: #fffff0;
 
   --font-display: var(--font-oswald), "Arial Narrow", sans-serif;
   --font-script: var(--font-instrument-serif), "Georgia", serif;

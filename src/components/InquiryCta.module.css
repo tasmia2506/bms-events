@@ -23,8 +23,8 @@
     90deg,
     var(--color-royal) 0%,
     var(--color-royal) 42%,
-    rgba(61, 38, 32, 0.82) 62%,
-    rgba(44, 26, 22, 0.65) 100%
+    rgba(73, 42, 26, 0.82) 62%,
+    rgba(73, 42, 26, 0.65) 100%
   );
 }
 
@@ -34,8 +34,8 @@
       180deg,
       var(--color-royal) 0%,
       var(--color-royal) 55%,
-      rgba(61, 38, 32, 0.8) 78%,
-      rgba(44, 26, 22, 0.7) 100%
+      rgba(73, 42, 26, 0.8) 78%,
+      rgba(73, 42, 26, 0.7) 100%
     );
   }
 }
@@ -71,7 +71,7 @@
   max-width: 440px;
   font-size: clamp(12px, calc(11.0px + 0.278vw), 15px);
   line-height: 1.6;
-  color: rgba(244, 239, 228, 0.85);
+  color: rgba(255, 255, 240, 0.85);
 }
 
 .actions {

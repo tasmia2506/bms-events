@@ -21,7 +21,7 @@
 .text {
   margin-top: 8px;
   font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
-  color: rgba(61, 38, 32, 0.6);
+  color: rgba(73, 42, 26, 0.6);
 }
 
 .action {

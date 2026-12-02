@@ -1,21 +1,21 @@
 .card {
   display: flex;
   flex-direction: column;
-  background-color: #f4efe5;
-  border: 1px solid #e4ddd3;
+  background-color: #fffff0;
+  border: 1px solid #fffff0;
   border-radius: 10px;
   overflow: hidden;
   transition: border-color 0.25s ease;
 }
 
 .card:hover {
-  border-color: #3d2620;
+  border-color: #492a1a;
 }
 
 .imageWrap {
   position: relative;
   height: 220px;
-  background-color: #f4efe5;
+  background-color: #fffff0;
   padding: 20px;
   box-sizing: border-box;
 }
@@ -50,14 +50,14 @@
   position: absolute;
   left: 8px;
   bottom: 8px;
-  background-color: rgba(61, 38, 32, 0.75);
+  background-color: rgba(73, 42, 26, 0.75);
   padding: 4px 8px;
   border-radius: 4px;
   text-align: center;
   font-size: clamp(9px, calc(7.3px + 0.185vw), 10px);
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: #f4efe5;
+  color: #fffff0;
 }
 
 .body {
@@ -65,7 +65,7 @@
   flex-direction: column;
   gap: 6px;
   padding: 18px 18px 20px;
-  border-top: 1px solid #efe9e0;
+  border-top: 1px solid #fffff0;
 }
 
 .category {
@@ -74,7 +74,7 @@
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #a5b45f;
+  color: #91674d;
 }
 
 .name {
@@ -83,7 +83,7 @@
   font-weight: 500;
   text-transform: none;
   letter-spacing: 0;
-  color: #241722;
+  color: #492a1a;
 }
 
 .action {
@@ -94,11 +94,11 @@
   font-family: var(--font-sans);
   font-size: clamp(9.6px, calc(8.8px + 0.222vw), 12px);
   font-weight: 500;
-  color: #b01865;
+  color: #91674d;
   transition: gap 0.25s ease, color 0.25s ease;
 }
 
 .card:hover .action {
   gap: 8px;
-  color: #3d2620;
+  color: #492a1a;
 }

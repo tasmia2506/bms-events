@@ -6,9 +6,9 @@
   z-index: 60;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  border-top: 1px solid rgba(61, 38, 32, 0.1);
+  border-top: 1px solid rgba(73, 42, 26, 0.1);
   background-color: var(--color-ivory);
-  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 -4px 12px rgba(73, 42, 26, 0.06);
 }
 
 @media (min-width: 1024px) {
@@ -28,13 +28,16 @@
 }
 
 .itemMid {
-  border-left: 1px solid rgba(61, 38, 32, 0.1);
-  border-right: 1px solid rgba(61, 38, 32, 0.1);
+  border-left: 1px solid rgba(73, 42, 26, 0.1);
+  border-right: 1px solid rgba(73, 42, 26, 0.1);
 }
 
 .itemDark {
-  background-color: var(--color-powder);
-  color: var(--color-ink);
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+  background-color: var(--color-royal);
+  color: var(--color-ivory);
 }
 
 .label {

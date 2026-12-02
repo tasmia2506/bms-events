@@ -4,6 +4,7 @@ import { useLayoutEffect, useRef } from "react"
 import Image from "next/image"
 import { primaryWhatsApp, toWhatsAppHref } from "@/lib/business"
 import Button from "./ui/Button"
+import { QuoteButton } from "./QuoteModal"
 import { revealGroup } from "@/lib/scrollReveal"
 import styles from "./InquiryCta.module.css"
 
@@ -41,9 +42,9 @@ export default function InquiryCta() {
           arrangements.
         </p>
         <div className={styles.actions}>
-          <Button to="/contact" variant="lemon" pill icon="arrow-up-right">
+          <QuoteButton variant="lemon" pill icon="arrow-up-right">
             Request a Quote
-          </Button>
+          </QuoteButton>
           <Button
             href={toWhatsAppHref(primaryWhatsApp, "Hello BMS Tent House, I would like to enquire about your rental products.")}
             target="_blank"

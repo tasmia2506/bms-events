@@ -15,7 +15,7 @@
 .overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, var(--color-royal) 0%, rgba(61, 38, 32, 0.75) 55%, rgba(244, 239, 228, 0.55) 100%);
+  background: linear-gradient(135deg, var(--color-royal) 0%, rgba(73, 42, 26, 0.75) 55%, rgba(255, 255, 240, 0.55) 100%);
 }
 
 .heroInner {
@@ -33,7 +33,7 @@
   font-size: clamp(9.6px, calc(8.8px + 0.222vw), 12px);
   text-transform: uppercase;
   letter-spacing: var(--tracking-widest-xl);
-  color: rgba(244, 239, 228, 0.7);
+  color: rgba(255, 255, 240, 0.7);
 }
 
 .backLink:hover {
@@ -56,11 +56,11 @@
   margin-top: 12px;
   max-width: 560px;
   font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
-  color: rgba(244, 239, 228, 0.75);
+  color: rgba(255, 255, 240, 0.75);
 }
 
 .section {
-  background-color: #f4efe5;
+  background-color: #fffff0;
   padding: 64px 0;
 }
 
@@ -107,13 +107,13 @@
 }
 
 .ctaRow .ctaText {
-  color: rgba(244, 239, 228, 0.75);
+  color: rgba(255, 255, 240, 0.75);
 }
 
 .ctaText {
   max-width: 440px;
   font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
-  color: rgba(61, 38, 32, 0.6);
+  color: rgba(73, 42, 26, 0.6);
 }
 
 .ctaActions {

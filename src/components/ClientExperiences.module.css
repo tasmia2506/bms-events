@@ -1,7 +1,7 @@
 .section {
   position: relative;
   background-color: var(--color-royal);
-  background-image: linear-gradient(135deg, rgba(61, 38, 32, 0.94) 0%, rgba(61, 38, 32, 0.88) 55%, rgba(44, 26, 22, 0.78) 100%),
+  background-image: linear-gradient(135deg, rgba(73, 42, 26, 0.94) 0%, rgba(73, 42, 26, 0.88) 55%, rgba(73, 42, 26, 0.78) 100%),
     url("/images/backgrounds/contact-floral-dark.jpg");
   background-size: cover;
   background-position: center;
@@ -66,7 +66,7 @@
   padding: 32px 28px;
   background-color: var(--color-ivory-light);
   scroll-snap-align: start;
-  box-shadow: 0 16px 36px rgba(23, 20, 15, 0.12);
+  box-shadow: 0 16px 36px rgba(73, 42, 26, 0.12);
 }
 
 @media (min-width: 640px) {
@@ -78,7 +78,7 @@
 .quote {
   font-size: clamp(12.8px, calc(11.7px + 0.296vw), 16px);
   line-height: 1.6;
-  color: rgba(23, 20, 15, 0.75);
+  color: rgba(73, 42, 26, 0.75);
 }
 
 .name {
@@ -91,7 +91,7 @@
 .meta {
   margin-top: 2px;
   font-size: clamp(10.4px, calc(9.5px + 0.241vw), 13px);
-  color: rgba(23, 20, 15, 0.5);
+  color: rgba(73, 42, 26, 0.5);
 }
 
 .dots {
@@ -105,7 +105,7 @@
   width: 8px;
   height: 8px;
   border-radius: 999px;
-  background-color: rgba(244, 239, 228, 0.3);
+  background-color: rgba(255, 255, 240, 0.3);
 }
 
 .dotActive {
@@ -130,7 +130,7 @@
   justify-content: center;
   width: 42px;
   height: 42px;
-  border: 1px solid rgba(244, 239, 228, 0.5);
+  border: 1px solid rgba(255, 255, 240, 0.5);
   background: none;
   color: var(--color-ivory);
   transition: background-color 0.2s ease, color 0.2s ease;

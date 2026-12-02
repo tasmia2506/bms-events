@@ -76,7 +76,7 @@
   padding: 36px 32px;
   background-color: var(--color-ivory);
   border-radius: 24px;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 24px 60px rgba(73, 42, 26, 0.35);
 }
 
 @media (min-width: 900px) {
@@ -116,8 +116,8 @@
   margin-top: 10px;
   padding-bottom: 20px;
   font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
-  color: rgba(61, 38, 32, 0.6);
-  border-bottom: 1px solid rgba(61, 38, 32, 0.12);
+  color: rgba(73, 42, 26, 0.6);
+  border-bottom: 1px solid rgba(73, 42, 26, 0.12);
 }
 
 .steps {
@@ -131,7 +131,7 @@
   align-items: baseline;
   gap: 12px;
   padding: 16px 0;
-  border-bottom: 1px solid rgba(61, 38, 32, 0.1);
+  border-bottom: 1px solid rgba(73, 42, 26, 0.1);
 }
 
 .step:first-child {
@@ -164,5 +164,5 @@
   margin-top: 2px;
   font-size: clamp(10px, calc(9.2px + 0.231vw), 12.5px);
   line-height: 1.5;
-  color: rgba(61, 38, 32, 0.55);
+  color: rgba(73, 42, 26, 0.55);
 }

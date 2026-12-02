@@ -10,6 +10,7 @@ import { categories } from "@/data/products"
 import { servicesMenu } from "@/data/serviceMenu"
 import Button from "../ui/Button"
 import MobileMenu from "./MobileMenu"
+import { QuoteButton } from "../QuoteModal"
 import styles from "./Navbar.module.css"
 
 const rentalGroups = [
@@ -133,9 +134,9 @@ export default function Navbar() {
               <Phone size={15} />
               +91 {primaryContact.phone}
             </a>
-            <Button to="/contact" variant="dark" size="compact" pill icon="arrow-up-right">
+            <QuoteButton variant="dark" size="compact" pill icon="arrow-up-right">
               Get a Quote
-            </Button>
+            </QuoteButton>
           </div>
 
           <button

@@ -5,6 +5,7 @@ import Navbar from "@/components/navigation/Navbar"
 import Footer from "@/components/Footer"
 import WhatsAppButton from "@/components/WhatsAppButton"
 import StickyMobileCta from "@/components/StickyMobileCta"
+import { QuoteModalProvider } from "@/components/QuoteModal"
 
 const oswald = Oswald({
   subsets: ["latin"],
@@ -36,7 +37,7 @@ export const metadata = {
 }
 
 export const viewport = {
-  themeColor: "#3d2620",
+  themeColor: "#492a1a",
 }
 
 export default function RootLayout({ children }) {
@@ -44,11 +45,13 @@ export default function RootLayout({ children }) {
     <html lang="en" className={`${oswald.variable} ${instrumentSerif.variable} ${dmSans.variable}`}>
       <body>
         <LenisProvider>
-          <Navbar />
-          <main>{children}</main>
-          <Footer />
-          <WhatsAppButton />
-          <StickyMobileCta />
+          <QuoteModalProvider>
+            <Navbar />
+            <main>{children}</main>
+            <Footer />
+            <WhatsAppButton />
+            <StickyMobileCta />
+          </QuoteModalProvider>
         </LenisProvider>
       </body>
     </html>

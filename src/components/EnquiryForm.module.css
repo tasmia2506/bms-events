@@ -1,7 +1,7 @@
 .form {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 20px;
+  gap: 12px;
 }
 
 @media (min-width: 640px) {
@@ -20,16 +20,16 @@
 
 .input {
   width: 100%;
-  border: 1px solid rgba(61, 38, 32, 0.2);
-  background-color: #fff;
-  padding: 14px 16px;
+  border: 1px solid rgba(73, 42, 26, 0.2);
+  background-color: #fffff0;
+  padding: 10px 14px;
   font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
   color: var(--color-royal);
   font-family: var(--font-sans);
 }
 
 .input::placeholder {
-  color: rgba(61, 38, 32, 0.4);
+  color: rgba(73, 42, 26, 0.4);
 }
 
 .input:focus {
@@ -38,7 +38,7 @@
 }
 
 .selectPlaceholder {
-  color: rgba(61, 38, 32, 0.4);
+  color: rgba(73, 42, 26, 0.4);
 }
 
 .chevron {
@@ -47,7 +47,7 @@
   top: 50%;
   transform: translateY(-50%);
   pointer-events: none;
-  color: rgba(61, 38, 32, 0.5);
+  color: rgba(73, 42, 26, 0.5);
 }
 
 .error {
@@ -85,7 +85,7 @@
 .successText {
   margin-top: 12px;
   font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
-  color: rgba(61, 38, 32, 0.7);
+  color: rgba(73, 42, 26, 0.7);
 }
 
 .successAction {
