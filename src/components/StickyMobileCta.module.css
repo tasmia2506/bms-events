@@ -6,7 +6,7 @@
   z-index: 60;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  border-top: 1px solid rgba(194, 24, 91, 0.1);
+  border-top: 1px solid rgba(61, 38, 32, 0.1);
   background-color: var(--color-ivory);
   box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.06);
 }
@@ -28,8 +28,8 @@
 }
 
 .itemMid {
-  border-left: 1px solid rgba(194, 24, 91, 0.1);
-  border-right: 1px solid rgba(194, 24, 91, 0.1);
+  border-left: 1px solid rgba(61, 38, 32, 0.1);
+  border-right: 1px solid rgba(61, 38, 32, 0.1);
 }
 
 .itemDark {
@@ -38,7 +38,7 @@
 }
 
 .label {
-  font-size: 11px;
+  font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }

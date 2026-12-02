@@ -17,10 +17,10 @@
   align-items: center;
   gap: 10px;
   padding: 7px 20px;
-  border: 1px solid rgba(194, 24, 91, 0.25);
+  border: 1px solid rgba(61, 38, 32, 0.25);
   border-radius: 999px;
   text-align: center;
-  font-size: 11px;
+  font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
   text-transform: uppercase;
   letter-spacing: var(--tracking-widest-xl);
   color: var(--color-royal);
@@ -28,7 +28,7 @@
 }
 
 .labelDot {
-  font-size: 10px;
+  font-size: clamp(9px, calc(7.3px + 0.185vw), 10px);
   color: var(--color-royal);
 }
 
@@ -55,7 +55,7 @@
   font-style: normal;
   font-weight: 700;
   text-transform: uppercase;
-  font-size: 22px;
+  font-size: clamp(17.6px, calc(16.1px + 0.407vw), 22px);
   letter-spacing: 0.03em;
   color: var(--color-ink);
   white-space: nowrap;
@@ -67,6 +67,6 @@
 }
 
 .dot {
-  font-size: 13px;
+  font-size: clamp(10.4px, calc(9.5px + 0.241vw), 13px);
   color: var(--color-royal);
 }

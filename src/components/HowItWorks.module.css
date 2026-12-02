@@ -16,7 +16,7 @@
 
 .posterCaps {
   font-family: var(--font-display);
-  font-size: 44px;
+  font-size: clamp(27px, 2.44vw + 0.4rem, 44px);
   font-weight: 700;
   line-height: 1;
   letter-spacing: 0.01em;
@@ -25,7 +25,7 @@
 
 .posterScript {
   margin: 6px 0 0 20px;
-  font-size: 68px;
+  font-size: clamp(42px, 3.78vw + 0.4rem, 68px);
   color: var(--color-powder);
 }
 
@@ -35,12 +35,12 @@
   }
 
   .posterCaps {
-    font-size: 72px;
+    font-size: clamp(45px, 4.00vw + 0.4rem, 72px);
   }
 
   .posterScript {
     margin-left: 160px;
-    font-size: 150px;
+    font-size: clamp(120px, calc(110.0px + 2.778vw), 150px);
   }
 }
 
@@ -93,14 +93,14 @@
 }
 
 .eyebrow {
-  font-size: 30px;
+  font-size: clamp(19px, 1.67vw + 0.4rem, 30px);
   line-height: 1;
   color: var(--color-powder);
 }
 
 .heading {
   margin-top: 8px;
-  font-size: 36px;
+  font-size: clamp(22px, 2.00vw + 0.4rem, 36px);
   line-height: 1.1;
   letter-spacing: 0.02em;
   color: var(--color-royal);
@@ -108,16 +108,16 @@
 
 @media (min-width: 1024px) {
   .heading {
-    font-size: 44px;
+    font-size: clamp(27px, 2.44vw + 0.4rem, 44px);
   }
 }
 
 .lead {
   margin-top: 10px;
   padding-bottom: 20px;
-  font-size: 14px;
-  color: rgba(194, 24, 91, 0.6);
-  border-bottom: 1px solid rgba(194, 24, 91, 0.12);
+  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
+  color: rgba(61, 38, 32, 0.6);
+  border-bottom: 1px solid rgba(61, 38, 32, 0.12);
 }
 
 .steps {
@@ -131,7 +131,7 @@
   align-items: baseline;
   gap: 12px;
   padding: 16px 0;
-  border-bottom: 1px solid rgba(194, 24, 91, 0.1);
+  border-bottom: 1px solid rgba(61, 38, 32, 0.1);
 }
 
 .step:first-child {
@@ -146,14 +146,14 @@
 .stepNumber {
   flex-shrink: 0;
   font-family: var(--font-display);
-  font-size: 14px;
+  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
   font-weight: 700;
   color: var(--color-powder);
 }
 
 .stepTitle {
   font-family: var(--font-display);
-  font-size: 13px;
+  font-size: clamp(10.4px, calc(9.5px + 0.241vw), 13px);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -162,7 +162,7 @@
 
 .stepSubtitle {
   margin-top: 2px;
-  font-size: 12.5px;
+  font-size: clamp(10px, calc(9.2px + 0.231vw), 12.5px);
   line-height: 1.5;
-  color: rgba(194, 24, 91, 0.55);
+  color: rgba(61, 38, 32, 0.55);
 }

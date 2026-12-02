@@ -5,7 +5,7 @@
 }
 
 .script {
-  font-size: 40px;
+  font-size: clamp(25px, 2.22vw + 0.4rem, 40px);
   line-height: 1;
   color: var(--color-ivory);
 }
@@ -16,21 +16,21 @@
 
 .heading {
   margin-top: 4px;
-  font-size: 40px;
+  font-size: clamp(25px, 2.22vw + 0.4rem, 40px);
   color: var(--color-powder);
 }
 
 @media (min-width: 1024px) {
   .heading {
-    font-size: 48px;
+    font-size: clamp(30px, 2.67vw + 0.4rem, 48px);
   }
 }
 
 .sub {
   margin: 16px auto 0;
   max-width: 480px;
-  font-size: 14px;
-  color: rgba(255, 255, 240, 0.7);
+  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
+  color: rgba(244, 239, 228, 0.7);
 }
 
 .section {

@@ -19,7 +19,7 @@
 
 .brand {
   font-family: var(--font-display);
-  font-size: 15px;
+  font-size: clamp(12px, calc(11.0px + 0.278vw), 15px);
   letter-spacing: 0.04em;
   color: var(--color-ivory);
 }
@@ -57,13 +57,13 @@
 }
 
 .linkRow {
-  border-bottom: 1px solid rgba(255, 255, 240, 0.12);
+  border-bottom: 1px solid rgba(244, 239, 228, 0.12);
   padding: 16px 0;
 }
 
 .topLink {
   font-family: var(--font-display);
-  font-size: 28px;
+  font-size: clamp(17px, 1.56vw + 0.4rem, 28px);
   letter-spacing: 0.02em;
   color: var(--color-ivory);
   display: block;
@@ -105,7 +105,7 @@
 }
 
 .subGroupTitle {
-  font-size: 11px;
+  font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
   text-transform: uppercase;
   letter-spacing: var(--tracking-widest-xl);
   color: var(--color-powder);
@@ -113,13 +113,13 @@
 }
 
 .subLink {
-  font-size: 14px;
-  color: rgba(255, 255, 240, 0.75);
+  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
+  color: rgba(244, 239, 228, 0.75);
 }
 
 .bottomRow {
   padding: 24px;
-  border-top: 1px solid rgba(255, 255, 240, 0.12);
+  border-top: 1px solid rgba(244, 239, 228, 0.12);
 }
 
 .whatsappCta {
@@ -130,6 +130,6 @@
   display: block;
   margin-top: 16px;
   text-align: center;
-  font-size: 13px;
-  color: rgba(255, 255, 240, 0.6);
+  font-size: clamp(10.4px, calc(9.5px + 0.241vw), 13px);
+  color: rgba(244, 239, 228, 0.6);
 }

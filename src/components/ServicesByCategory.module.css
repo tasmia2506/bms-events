@@ -22,29 +22,29 @@
 }
 
 .eyebrow {
-  font-size: 32px;
+  font-size: clamp(20px, 1.78vw + 0.4rem, 32px);
   line-height: 1;
   color: var(--color-royal);
 }
 
 .heading {
   margin-top: 8px;
-  font-size: 36px;
+  font-size: clamp(22px, 2.00vw + 0.4rem, 36px);
   line-height: 1.1;
   color: var(--color-sapphire);
 }
 
 @media (min-width: 1024px) {
   .heading {
-    font-size: 44px;
+    font-size: clamp(27px, 2.44vw + 0.4rem, 44px);
   }
 }
 
 .lead {
   margin-top: 8px;
   max-width: 420px;
-  font-size: 14px;
-  color: rgba(194, 24, 91, 0.6);
+  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
+  color: rgba(61, 38, 32, 0.6);
 }
 
 .grid {
@@ -108,7 +108,7 @@
   background-color: rgba(23, 20, 15, 0.55);
   backdrop-filter: blur(4px);
   font-family: var(--font-display);
-  font-size: 11px;
+  font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
   letter-spacing: 0.06em;
   color: var(--color-ivory);
 }
@@ -147,7 +147,7 @@
 .tileName {
   margin-top: 22px;
   font-family: var(--font-display);
-  font-size: 18px;
+  font-size: clamp(14.4px, calc(13.2px + 0.333vw), 18px);
   font-weight: 600;
   text-transform: uppercase;
   color: var(--color-ink);
@@ -156,7 +156,7 @@
 .tileSubtitle {
   margin-top: 4px;
   max-width: 34ch;
-  font-size: 13px;
+  font-size: clamp(10.4px, calc(9.5px + 0.241vw), 13px);
   line-height: 1.5;
   color: rgba(23, 20, 15, 0.6);
 }
@@ -174,7 +174,7 @@
   padding: 5px 12px;
   border-radius: 999px;
   background-color: var(--color-ink);
-  font-size: 10px;
+  font-size: clamp(9px, calc(7.3px + 0.185vw), 10px);
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--color-ivory);

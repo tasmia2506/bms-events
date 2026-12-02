@@ -1,6 +1,6 @@
 .hero {
   background-color: var(--color-royal);
-  background-image: linear-gradient(135deg, rgba(194, 24, 91, 0.9) 0%, rgba(158, 18, 73, 0.88) 55%, rgba(215, 227, 74, 0.55) 100%),
+  background-image: linear-gradient(135deg, rgba(61, 38, 32, 0.9) 0%, rgba(44, 26, 22, 0.88) 55%, rgba(244, 239, 228, 0.55) 100%),
     url("/images/backgrounds/products-header-bg.webp");
   background-size: cover;
   background-position: center;
@@ -11,10 +11,10 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 12px;
+  font-size: clamp(9.6px, calc(8.8px + 0.222vw), 12px);
   text-transform: uppercase;
   letter-spacing: var(--tracking-widest-xl);
-  color: rgba(255, 255, 240, 0.7);
+  color: rgba(244, 239, 228, 0.7);
 }
 
 .backLink:hover {
@@ -23,32 +23,32 @@
 
 .script {
   margin-top: 16px;
-  font-size: 32px;
+  font-size: clamp(20px, 1.78vw + 0.4rem, 32px);
   line-height: 1;
   color: var(--color-powder);
 }
 
 .heading {
   margin-top: 4px;
-  font-size: 36px;
+  font-size: clamp(22px, 2.00vw + 0.4rem, 36px);
   color: var(--color-ivory);
 }
 
 @media (min-width: 1024px) {
   .heading {
-    font-size: 48px;
+    font-size: clamp(30px, 2.67vw + 0.4rem, 48px);
   }
 }
 
 .description {
   margin-top: 12px;
   max-width: 560px;
-  font-size: 14px;
-  color: rgba(255, 255, 240, 0.75);
+  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
+  color: rgba(244, 239, 228, 0.75);
 }
 
 .section {
-  background-color: #fff4e8;
+  background-color: #f4efe5;
   padding: 64px 0;
 }
 

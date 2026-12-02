@@ -9,19 +9,19 @@
 }
 
 .code {
-  font-size: 56px;
+  font-size: clamp(35px, 3.11vw + 0.4rem, 56px);
   color: var(--color-royal);
 }
 
 .heading {
   margin-top: 12px;
-  font-size: 24px;
+  font-size: clamp(15px, 1.33vw + 0.4rem, 24px);
 }
 
 .text {
   margin-top: 8px;
-  font-size: 14px;
-  color: rgba(194, 24, 91, 0.6);
+  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
+  color: rgba(61, 38, 32, 0.6);
 }
 
 .action {

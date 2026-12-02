@@ -63,7 +63,7 @@ export default function Hero() {
       <div className={styles.visual}>
         <div className={styles.imageWrap}>
           <Image
-            src="/images/backgrounds/hero-collage-v2.webp"
+            src="/images/landing-page.jpeg"
             alt="BMS Tent House event collage — premium tent canopy, dining tables, lounge furniture, stage with sound and lighting, and cooling equipment"
             fill
             priority
@@ -110,7 +110,7 @@ export default function Hero() {
 
           <div className={styles.actions}>
             <span className={styles.actionItem}>
-              <Button to="/products" variant="lemon" pill icon="arrow-up-right">
+              <Button to="/products" variant="dark" pill icon="arrow-up-right">
                 Explore Rentals
               </Button>
             </span>

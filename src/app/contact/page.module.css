@@ -2,7 +2,7 @@
   position: relative;
   padding-top: var(--header-height);
   background-color: var(--color-royal-soft);
-  background-image: linear-gradient(135deg, rgba(158, 18, 73, 0.88) 0%, rgba(194, 24, 91, 0.82) 45%, rgba(185, 201, 50, 0.55) 100%),
+  background-image: linear-gradient(135deg, rgba(44, 26, 22, 0.88) 0%, rgba(61, 38, 32, 0.82) 45%, rgba(185, 201, 50, 0.55) 100%),
     url("/images/backgrounds/contact-floral-dark.jpg");
   background-size: cover;
   background-position: center;
@@ -40,21 +40,21 @@
 }
 
 .eyebrow {
-  font-size: 32px;
+  font-size: clamp(20px, 1.78vw + 0.4rem, 32px);
   line-height: 1;
   color: var(--color-powder);
 }
 
 .heroHeading {
   margin-top: 8px;
-  font-size: 40px;
+  font-size: clamp(25px, 2.22vw + 0.4rem, 40px);
   line-height: 1.08;
   color: var(--color-ivory);
 }
 
 @media (min-width: 768px) {
   .heroHeading {
-    font-size: 56px;
+    font-size: clamp(35px, 3.11vw + 0.4rem, 56px);
   }
 }
 
@@ -65,9 +65,9 @@
 .heroLead {
   margin-top: 18px;
   max-width: 440px;
-  font-size: 15px;
+  font-size: clamp(12px, calc(11.0px + 0.278vw), 15px);
   line-height: 1.65;
-  color: rgba(255, 255, 240, 0.75);
+  color: rgba(244, 239, 228, 0.75);
 }
 
 .badgeRow {
@@ -83,7 +83,7 @@
   gap: 8px;
   padding: 9px 16px;
   border-radius: 999px;
-  font-size: 12px;
+  font-size: clamp(9.6px, calc(8.8px + 0.222vw), 12px);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -125,7 +125,7 @@
   gap: 14px;
   padding: 14px 18px 14px 14px;
   border-radius: 20px;
-  box-shadow: 0 10px 24px rgba(194, 24, 91, 0.12);
+  box-shadow: 0 10px 24px rgba(61, 38, 32, 0.12);
   transition: transform 0.15s ease;
 }
 
@@ -151,7 +151,7 @@
   border-radius: 999px;
   background-color: #fff;
   font-family: var(--font-display);
-  font-size: 14px;
+  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
   font-weight: 700;
   color: var(--color-royal);
 }
@@ -165,7 +165,7 @@
 }
 
 .personName {
-  font-size: 14px;
+  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
   font-weight: 600;
 }
 
@@ -179,11 +179,11 @@
 
 .personRole {
   margin-top: 2px;
-  font-size: 12px;
+  font-size: clamp(9.6px, calc(8.8px + 0.222vw), 12px);
 }
 
 .personMagenta .personRole {
-  color: rgba(255, 255, 240, 0.7);
+  color: rgba(244, 239, 228, 0.7);
 }
 
 .personLemon .personRole {
@@ -195,7 +195,7 @@
   background-color: #fff;
   border-radius: 24px;
   text-align: center;
-  box-shadow: 0 30px 70px rgba(194, 24, 91, 0.16);
+  box-shadow: 0 30px 70px rgba(61, 38, 32, 0.16);
 }
 
 @media (min-width: 640px) {
@@ -205,7 +205,7 @@
 }
 
 .formHeading {
-  font-size: 26px;
+  font-size: clamp(16px, 1.44vw + 0.4rem, 26px);
   color: var(--color-royal);
 }
 
@@ -213,7 +213,7 @@
   margin: 10px auto 0;
   width: 64px;
   height: 1px;
-  background-color: rgba(194, 24, 91, 0.2);
+  background-color: rgba(61, 38, 32, 0.2);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -223,13 +223,13 @@
   display: inline-flex;
   padding: 0 8px;
   background-color: #fff;
-  font-size: 11px;
+  font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
   color: var(--color-powder-dark);
 }
 
 .formLead {
   margin-top: 14px;
-  font-size: 13.5px;
+  font-size: clamp(10.8px, calc(9.9px + 0.250vw), 13.5px);
   line-height: 1.6;
   color: rgba(23, 20, 15, 0.6);
 }
@@ -264,7 +264,7 @@
   padding: 40px 28px;
   background-color: #fff;
   border-radius: 24px;
-  box-shadow: 0 20px 48px rgba(194, 24, 91, 0.1);
+  box-shadow: 0 20px 48px rgba(61, 38, 32, 0.1);
 }
 
 .infoIcon {
@@ -288,13 +288,13 @@
 
 .infoTitle {
   margin-top: 18px;
-  font-size: 18px;
+  font-size: clamp(14.4px, calc(13.2px + 0.333vw), 18px);
   color: var(--color-ink);
 }
 
 .infoText {
   margin-top: 16px;
-  font-size: 13.5px;
+  font-size: clamp(10.8px, calc(9.9px + 0.250vw), 13.5px);
   line-height: 1.6;
   color: rgba(23, 20, 15, 0.6);
 }
@@ -305,7 +305,7 @@
   align-items: center;
   gap: 10px;
   font-family: var(--font-display);
-  font-size: 20px;
+  font-size: clamp(16px, calc(14.7px + 0.370vw), 20px);
   font-weight: 700;
   color: var(--color-royal);
 }
@@ -314,7 +314,7 @@
   padding: 3px 10px;
   border-radius: 999px;
   background-color: var(--color-powder);
-  font-size: 9px;
+  font-size: clamp(9px, calc(6.6px + 0.167vw), 9px);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -326,7 +326,7 @@
   display: flex;
   flex-direction: column;
   gap: 6px;
-  font-size: 13px;
+  font-size: clamp(10.4px, calc(9.5px + 0.241vw), 13px);
   color: rgba(23, 20, 15, 0.55);
 }
 
@@ -358,7 +358,7 @@
   font-family: var(--font-script);
   font-style: italic;
   font-weight: 400;
-  font-size: 32px;
+  font-size: clamp(20px, 1.78vw + 0.4rem, 32px);
   line-height: 1;
   text-transform: none;
   letter-spacing: 0;
@@ -367,19 +367,19 @@
 
 @media (min-width: 768px) {
   .mapEyebrow {
-    font-size: 42px;
+    font-size: clamp(26px, 2.33vw + 0.4rem, 42px);
   }
 }
 
 .mapHeading {
   margin-top: 10px;
-  font-size: 40px;
+  font-size: clamp(25px, 2.22vw + 0.4rem, 40px);
   color: var(--color-ivory);
 }
 
 @media (min-width: 768px) {
   .mapHeading {
-    font-size: 56px;
+    font-size: clamp(35px, 3.11vw + 0.4rem, 56px);
   }
 }
 
@@ -426,7 +426,7 @@
 }
 
 .mapOverlayLabel {
-  font-size: 11px;
+  font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: var(--tracking-widest-xl);
@@ -435,15 +435,15 @@
 
 .mapOverlayName {
   margin-top: 8px;
-  font-size: 20px;
+  font-size: clamp(16px, calc(14.7px + 0.370vw), 20px);
   color: var(--color-ivory);
 }
 
 .mapOverlayAddress {
   margin-top: 8px;
-  font-size: 13px;
+  font-size: clamp(10.4px, calc(9.5px + 0.241vw), 13px);
   line-height: 1.6;
-  color: rgba(255, 255, 240, 0.7);
+  color: rgba(244, 239, 228, 0.7);
 }
 
 .mapOverlay > :global(a) {
@@ -466,7 +466,7 @@
   justify-content: space-between;
   padding: 16px 24px;
   background-color: var(--color-ivory-light);
-  font-size: 14px;
+  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
   color: var(--color-ink);
   transition: background-color 0.2s ease, color 0.2s ease;
 }

@@ -40,7 +40,7 @@ export default function AboutFlow() {
       <div className={styles.imagePanel}>
         <div className={styles.imageInner}>
           <Image
-            src="/images/backgrounds/about-brand-collage.webp"
+            src="/images/about-us-page.jpeg"
             alt="BMS Tent House brand collage — tents, dining, stage and lounge furniture"
             fill
             sizes="(min-width: 1024px) 50vw, 100vw"

@@ -33,28 +33,28 @@
 }
 
 .eyebrow {
-  font-size: 32px;
+  font-size: clamp(20px, 1.78vw + 0.4rem, 32px);
   line-height: 1;
   color: var(--color-royal);
 }
 
 .heading {
   margin-top: 8px;
-  font-size: 36px;
+  font-size: clamp(22px, 2.00vw + 0.4rem, 36px);
   line-height: 1.1;
   color: var(--color-sapphire);
 }
 
 @media (min-width: 768px) {
   .heading {
-    font-size: 44px;
+    font-size: clamp(27px, 2.44vw + 0.4rem, 44px);
   }
 }
 
 .lead {
   margin-top: 8px;
-  font-size: 14px;
-  color: rgba(194, 24, 91, 0.6);
+  font-size: clamp(11.2px, calc(10.3px + 0.259vw), 14px);
+  color: rgba(61, 38, 32, 0.6);
 }
 
 .carouselWrap {
@@ -80,7 +80,7 @@
     border: none;
     background-color: var(--color-royal);
     color: var(--color-ivory);
-    box-shadow: 0 10px 24px rgba(194, 24, 91, 0.3);
+    box-shadow: 0 10px 24px rgba(61, 38, 32, 0.3);
     transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
   }
 }
@@ -124,7 +124,7 @@
   padding: 18px;
   background-color: var(--color-ivory-light);
   border-radius: 32px;
-  box-shadow: 0 14px 36px rgba(194, 24, 91, 0.1);
+  box-shadow: 0 14px 36px rgba(61, 38, 32, 0.1);
   scroll-snap-align: start;
 }
 
@@ -155,7 +155,7 @@
   margin-top: 14px;
   padding: 7px 18px;
   text-align: center;
-  font-size: 10px;
+  font-size: clamp(9px, calc(7.3px + 0.185vw), 10px);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -185,7 +185,7 @@
   border-radius: 999px;
   background-color: var(--color-ivory);
   color: var(--color-royal);
-  box-shadow: 0 4px 10px rgba(194, 24, 91, 0.2);
+  box-shadow: 0 4px 10px rgba(61, 38, 32, 0.2);
 }
 
 .infoRow {
@@ -198,7 +198,7 @@
 }
 
 .name {
-  font-size: 16px;
+  font-size: clamp(12.8px, calc(11.7px + 0.296vw), 16px);
   font-weight: 600;
   color: var(--color-royal);
 }
@@ -212,7 +212,7 @@
   border-radius: 999px;
   border: 1px solid transparent;
   background-color: var(--color-powder);
-  font-size: 11px;
+  font-size: clamp(9px, calc(8.1px + 0.204vw), 11px);
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.04em;

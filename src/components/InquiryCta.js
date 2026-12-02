@@ -41,14 +41,14 @@ export default function InquiryCta() {
           arrangements.
         </p>
         <div className={styles.actions}>
-          <Button to="/contact" variant="dark" pill icon="arrow-up-right">
+          <Button to="/contact" variant="lemon" pill icon="arrow-up-right">
             Request a Quote
           </Button>
           <Button
             href={toWhatsAppHref(primaryWhatsApp, "Hello BMS Tent House, I would like to enquire about your rental products.")}
             target="_blank"
             rel="noopener noreferrer"
-            variant="outline-dark"
+            variant="outline-light"
             pill
             icon="whatsapp"
           >

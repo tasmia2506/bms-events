@@ -51,7 +51,7 @@ export default function About() {
         </div>
         <div className={styles.heroThumb}>
           <Image
-            src="/images/backgrounds/about-brand-collage.webp"
+            src="/images/about-us-page.jpeg"
             alt="BMS Tent House brand collage — tents, dining, stage and lounge furniture"
             fill
             sizes="(min-width: 768px) 400px, 70vw"
