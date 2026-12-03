@@ -23,7 +23,7 @@ export default function StickyMobileCta() {
         <WhatsAppIcon size={16} />
         <span className={styles.label}>WhatsApp</span>
       </a>
-      <button type="button" onClick={openQuote} className={`${styles.item} ${styles.itemDark}`}>
+      <button type="button" onClick={() => openQuote()} className={`${styles.item} ${styles.itemDark}`}>
         <ArrowUpRight size={16} />
         <span className={styles.label}>Get a Quote</span>
       </button>

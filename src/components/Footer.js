@@ -7,6 +7,7 @@ import CopyrightYear from "./CopyrightYear"
 import WhatsAppIcon from "./icons/WhatsAppIcon"
 import { QuoteButton } from "./QuoteModal"
 import MapEmbed from "./MapEmbed"
+import { CookieSettingsButton } from "./CookieConsent"
 import styles from "./Footer.module.css"
 
 const navLinks = [
@@ -109,6 +110,7 @@ export default function Footer() {
           <Link href="/locations">Our Locations</Link>
           <Link href="/privacy-policy">Privacy Policy</Link>
           <Link href="/terms">Terms &amp; Conditions</Link>
+          <CookieSettingsButton className={styles.cookieBtn} />
         </div>
       </div>
 

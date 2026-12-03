@@ -21,7 +21,7 @@ const rentalGroups = [
   },
   {
     title: "Technical & Support",
-    slugs: ["sound-lighting-cooling", "catering-service-equipment", "event-management-equipment"],
+    slugs: ["sound-lighting-cooling", "catering-service-equipment"],
   },
 ]
 
@@ -36,8 +36,6 @@ export default function Navbar() {
   const [openMenu, setOpenMenu] = useState(null) // "services" | "rentals" | null
   const [mobileOpen, setMobileOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
-  // The rental dropdown holds ~40 thumbnails — only mount them after first use.
-  const [rentalsSeen, setRentalsSeen] = useState(false)
   const pathname = usePathname()
   const isHome = pathname === "/"
   // Landing page: nav blends into the hero until the page is scrolled.
@@ -89,7 +87,6 @@ export default function Navbar() {
   const handleEnter = (menu, ref) => {
     window.clearTimeout(closeTimeout.current)
     setOpenMenu(menu)
-    if (menu === "rentals") setRentalsSeen(true)
     animatePanel(ref, true)
   }
 
@@ -175,19 +172,15 @@ export default function Navbar() {
           onMouseLeave={() => handleLeave("services", megaRef)}
         >
           <div className={styles.panelInner}>
+            <div className={styles.megaTopRow}>
+              <Link href="/services" className={styles.exploreAll}>
+                Explore All
+                <ArrowUpRight size={12} />
+              </Link>
+            </div>
             <div className={styles.megaGrid}>
               {servicesMenu.map((col) => (
                 <div key={col.code} className={styles.megaColumn}>
-                  <div className={styles.megaColumnTitle}>
-                    <span className={styles.megaColumnTitleLabel}>
-                      <col.icon size={15} />
-                      <span>{col.title}</span>
-                    </span>
-                    <Link href="/services" className={styles.exploreAll}>
-                      Explore All
-                      <ArrowUpRight size={12} />
-                    </Link>
-                  </div>
                   <div className={styles.megaThumbList}>
                     {col.items.map((item) => (
                       <Link key={item.label} href={`/products/${item.categorySlug}`} className={styles.megaThumbItem}>
@@ -241,26 +234,16 @@ export default function Navbar() {
                         <ArrowUpRight size={12} />
                       </Link>
                     </div>
-                    <div className={styles.rentalProductGrid}>
-                      {rentalsSeen && groupCategories.flatMap((cat) =>
-                        cat.products.map((product) => (
-                          <Link
-                            key={`${cat.slug}-${product.name}`}
-                            href={`/products/${cat.slug}`}
-                            className={styles.rentalProductLink}
-                          >
-                            <span className={styles.rentalProductThumb}>
-                              {product.external ? (
-                                // eslint-disable-next-line @next/next/no-img-element -- unconfigured remote (Unsplash) placeholder
-                                <img src={product.image} alt="" loading="lazy" />
-                              ) : (
-                                <Image src={product.image} alt="" fill sizes="32px" />
-                              )}
-                            </span>
-                            {product.name}
-                          </Link>
-                        )),
-                      )}
+                    <div className={styles.rentalCategoryList}>
+                      {groupCategories.map((cat) => (
+                        <Link key={cat.slug} href={`/products/${cat.slug}`} className={styles.rentalCategoryLink}>
+                          <span className={styles.rentalCategoryCode}>{cat.code}</span>
+                          <span className={styles.rentalCategoryName}>{cat.name}</span>
+                          <span className={styles.rentalCategoryCount}>
+                            {cat.products.length} {cat.products.length === 1 ? "item" : "items"}
+                          </span>
+                        </Link>
+                      ))}
                     </div>
                   </div>
                 )

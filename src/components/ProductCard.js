@@ -1,6 +1,5 @@
 import Image from "next/image"
-import { ArrowUpRight } from "lucide-react"
-import { primaryWhatsApp, toWhatsAppHref } from "@/lib/business"
+import { QuoteButton } from "./QuoteModal"
 import styles from "./ProductCard.module.css"
 
 export default function ProductCard({ product, categoryName }) {
@@ -20,18 +19,15 @@ export default function ProductCard({ product, categoryName }) {
       <div className={styles.body}>
         <p className={styles.category}>{categoryName}</p>
         <h4 className={styles.name}>{product.name}</h4>
-        <a
-          href={toWhatsAppHref(
-            primaryWhatsApp,
-            `Hello BMS Tent House, I'd like to enquire about "${product.name}" (${categoryName}).`,
-          )}
-          target="_blank"
-          rel="noopener noreferrer"
+        <QuoteButton
+          variant="ghost"
+          size="link"
+          icon="arrow-up-right"
           className={styles.action}
+          product={`${product.name} (${categoryName})`}
         >
           Request Quote
-          <ArrowUpRight size={14} />
-        </a>
+        </QuoteButton>
       </div>
     </div>
   )

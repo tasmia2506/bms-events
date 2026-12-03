@@ -3,7 +3,7 @@
 import { useLayoutEffect, useRef } from "react"
 import Link from "next/link"
 import Image from "next/image"
-import { Tent, Armchair, UtensilsCrossed, Mic2, Volume2, ChefHat, Settings2 } from "lucide-react"
+import { Tent, Armchair, UtensilsCrossed, Mic2, Volume2, ChefHat } from "lucide-react"
 import { categories } from "@/data/products"
 import Button from "./ui/Button"
 import { revealGroup, revealClip } from "@/lib/scrollReveal"
@@ -18,7 +18,7 @@ const featured = [
   },
   {
     slug: "furniture-rentals",
-    subtitle: "Carved puja chairs, banquet seating, Tiffany and Chiavari chairs, sofas and lounge furniture.",
+    subtitle: "Carved puja chairs, banquet seating, Tiffany and Chiavari chairs, sofas, lounge furniture and pooja thali sets.",
     tags: ["Seating", "Lounge"],
     icon: Armchair,
   },
@@ -31,7 +31,7 @@ const featured = [
   },
   {
     slug: "stage-event-structures",
-    subtitle: "Stage platforms, trussing and event structures.",
+    subtitle: "Stage platforms, trussing, event structures and queue management.",
     tags: ["Staging", "Structures"],
     icon: Mic2,
   },
@@ -45,16 +45,9 @@ const featured = [
   {
     slug: "catering-service-equipment",
     title: "Catering & Service Equipment",
-    subtitle: "Brass pooja thalis, catering vessels and dining support equipment.",
+    subtitle: "Chafing dishes, crockery, ladles and large cooking vessels.",
     tags: ["Catering", "Serving"],
     icon: ChefHat,
-  },
-  {
-    slug: "event-management-equipment",
-    title: "Event Equipment & Setups",
-    subtitle: "Event setup equipment and supporting rental arrangements.",
-    tags: ["Setup", "Support"],
-    icon: Settings2,
   },
 ]
 

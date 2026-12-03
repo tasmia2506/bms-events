@@ -22,9 +22,10 @@ export default function PrivacyPolicy() {
           is not sold or shared with third parties for marketing purposes.
         </p>
         <p>
-          <strong>Cookies:</strong> this website does not use its own cookies to track visitors. Some pages embed
-          Google Maps to show our locations; Google may set its own cookies when that embedded map loads, governed
-          by Google&apos;s own privacy policy. We do not control or access those cookies.
+          <strong>Cookies:</strong> this website does not use advertising or tracking cookies. Your answer to the
+          cookie notice is saved in your browser&apos;s local storage, and you can change it using &quot;Cookie
+          Settings&quot; at the bottom of any page. Google Maps loads only when you tap a map, and Google may then set
+          its own cookies under its own privacy policy. If you decline, maps open on Google Maps in a new tab instead.
         </p>
         <p>
           <strong>Contact:</strong> for any questions about this policy, please reach us at{" "}

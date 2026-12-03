@@ -202,6 +202,19 @@
   gap: 8px 24px;
 }
 
+.cookieBtn {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.cookieBtn:hover {
+  text-decoration: underline;
+}
+
 .legalLinks a:hover {
   color: var(--color-ivory);
 }

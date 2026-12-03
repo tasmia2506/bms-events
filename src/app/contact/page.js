@@ -2,6 +2,7 @@ import { Phone, MapPin, Mail, Check } from "lucide-react"
 import EnquiryForm from "@/components/EnquiryForm"
 import Button from "@/components/ui/Button"
 import CopyButton from "@/components/CopyButton"
+import MapEmbed from "@/components/MapEmbed"
 import {
   branches,
   business,
@@ -179,13 +180,9 @@ export default function Contact() {
               View on Google Maps
             </Button>
           </div>
-          <iframe
-            src={`https://www.google.com/maps?q=${encodeURIComponent(headOffice.mapsQuery)}&output=embed`}
-            title={`Map for ${headOffice.name}`}
-            loading="lazy"
-            className={styles.mapFrame}
-            referrerPolicy="no-referrer-when-downgrade"
-          />
+          <div className={styles.mapFrame}>
+            <MapEmbed query={headOffice.mapsQuery} title={`Map for ${headOffice.name}`} />
+          </div>
         </div>
 
         <div className={styles.otherBranches}>

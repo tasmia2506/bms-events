@@ -1,5 +1,11 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Removed categories — keep old links working.
+  async redirects() {
+    return [
+      { source: "/products/event-management-equipment", destination: "/products/stage-event-structures", permanent: false },
+    ];
+  },
   images: {
     remotePatterns: [
       {

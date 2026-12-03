@@ -12,7 +12,11 @@ export const useQuoteModal = () => useContext(QuoteModalContext)
 
 export function QuoteModalProvider({ children }) {
   const [open, setOpen] = useState(false)
-  const openQuote = useCallback(() => setOpen(true), [])
+  const [product, setProduct] = useState("")
+  const openQuote = useCallback((productName = "") => {
+    setProduct(productName)
+    setOpen(true)
+  }, [])
   const closeQuote = useCallback(() => setOpen(false), [])
   const value = useMemo(() => ({ openQuote }), [openQuote])
 
@@ -41,7 +45,7 @@ export function QuoteModalProvider({ children }) {
               Book Your Event
             </h2>
             <p className={styles.lead}>Fill in your details and our team will connect with you right away.</p>
-            <EnquiryForm />
+            <EnquiryForm defaultProducts={product} />
           </div>
         </div>
       )}
@@ -50,10 +54,10 @@ export function QuoteModalProvider({ children }) {
 }
 
 /** Button that opens the booking form — usable from server components too. */
-export function QuoteButton({ children, ...props }) {
+export function QuoteButton({ children, product, ...props }) {
   const { openQuote } = useQuoteModal()
   return (
-    <Button onClick={openQuote} {...props}>
+    <Button onClick={() => openQuote(product)} {...props}>
       {children}
     </Button>
   )

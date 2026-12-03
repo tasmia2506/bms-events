@@ -27,7 +27,7 @@ export const categories = [
     code: "02",
     name: "Furniture Rentals",
     description:
-      "Carved puja chairs, banquet seating, Tiffany and Chiavari chairs, sofas and lounge furniture finished to a premium standard for every kind of event.",
+      "Carved puja chairs, banquet seating, Tiffany and Chiavari chairs, sofas, lounge furniture and brass pooja thali sets, finished to a premium standard for every kind of event.",
     heroImage: "/images/categories/furniture-rentals-v2.webp",
     products: [
       { name: "Puja Chair — Gold Carved", image: "/images/catalogue/page_01.webp" },
@@ -48,6 +48,7 @@ export const categories = [
       { name: "White Chair Covers — Garden Setup", image: "/images/rental/white-cover-garden-setup.webp" },
       { name: "Lounge Sofas — Tent Setup", image: "/images/rental/lounge-sofa-tent-setup.webp" },
       { name: "Chair Cover with Sash", image: "/images/catalogue/page_28.webp" },
+      { name: "Brass Pooja Thali & Chowki Set", image: "/images/catalogue/page_26.webp" },
     ],
   },
   {
@@ -78,13 +79,14 @@ export const categories = [
     code: "04",
     name: "Stage & Event Structures",
     description:
-      "Podiums, lecterns and ceremonial fixtures finished to a standard fit for inaugurations, receptions and premium venue events.",
+      "Stages, podiums, lecterns, ceremonial fixtures and queue management stanchions for inaugurations, receptions and premium venue events.",
     heroImage: "/images/categories/stage-event-structures-v2.webp",
     products: [
       { name: "Podium — Wood & Chrome", image: "/images/catalogue/page_03.webp" },
       { name: "Podium — Glass & Chrome", image: "/images/catalogue/page_19.webp" },
       { name: "Traditional Brass Inauguration Lamp", image: "/images/catalogue/page_04.webp" },
       { name: "Wedding & Dance Stages", image: "/images/rental/stage-tent-gold-backdrop.webp" },
+      { name: "Queue Management Stanchion & Rope", image: "/images/catalogue/page_17.webp" },
     ],
   },
   {
@@ -116,35 +118,16 @@ export const categories = [
     code: "06",
     name: "Catering & Service Equipment",
     description:
-      "Ceremonial and serving essentials — from brass pooja thalis to dining support equipment — for weddings and traditional functions.",
+      "Serving and cooking essentials — from buffet chafing dishes and crockery to large cooking vessels — for weddings and large functions.",
     heroImage: "/images/categories/catering-service-equipment-v2.webp",
     products: [
-      { name: "Brass Pooja Thali & Chowki Set", image: "/images/catalogue/page_26.webp" },
-      {
-        name: "Catering Vessels",
-        image: "https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1200&q=80",
-        representative: true,
-        external: true,
-      },
-      {
-        name: "Crockery & Serving Equipment",
-        image: "https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=1200&q=80",
-        representative: true,
-        external: true,
-      },
-    ],
-  },
-  {
-    slug: "event-management-equipment",
-    code: "07",
-    name: "Event Management Equipment",
-    description:
-      "Queue management stanchions and arrangement essentials that keep large gatherings organised and premium venues looking sharp.",
-    heroImage: "/images/categories/event-management-equipment-v2.webp",
-    products: [
-      { name: "Queue Management Stanchion & Rope", image: "/images/catalogue/page_17.webp" },
-      { name: "Chair Covers & Sashes", image: "/images/catalogue/page_28.webp" },
-      { name: "Table Skirting & Linen", image: "/images/catalogue/page_30.webp" },
+      { name: "Gold Buffet Chafing Dishes", image: "/images/rental/gold-chafing-dishes.webp" },
+      { name: "Stainless Steel Chafing Dishes", image: "/images/rental/steel-chafing-dishes.webp" },
+      { name: "Plates & Cutlery Setup", image: "/images/rental/plates-cutlery-setup.webp" },
+      { name: "Serving Bowls & Spoons", image: "/images/rental/serving-bowls-spoons.webp" },
+      { name: "Serving Ladles", image: "/images/rental/serving-ladles.webp" },
+      { name: "Large Cooking Vessels", image: "/images/rental/large-cooking-vessels.webp" },
+      { name: "Bulk Cooking Pot", image: "/images/rental/bulk-cooking-pot.webp" },
     ],
   },
 ]

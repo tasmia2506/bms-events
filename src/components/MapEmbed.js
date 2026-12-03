@@ -2,6 +2,8 @@
 
 import { useState } from "react"
 import { MapPin } from "lucide-react"
+import { useConsent } from "@/lib/consent"
+import { toMapsHref } from "@/lib/business"
 import styles from "./MapEmbed.module.css"
 
 /**
@@ -10,8 +12,9 @@ import styles from "./MapEmbed.module.css"
  */
 export default function MapEmbed({ query, title }) {
   const [loaded, setLoaded] = useState(false)
+  const declined = useConsent() === "declined"
 
-  if (loaded) {
+  if (loaded && !declined) {
     return (
       <iframe
         src={`https://www.google.com/maps?q=${encodeURIComponent(query)}&output=embed`}
@@ -24,9 +27,14 @@ export default function MapEmbed({ query, title }) {
   }
 
   return (
-    <button type="button" className={styles.facade} onClick={() => setLoaded(true)} aria-label={`Load map: ${title}`}>
+    <button
+      type="button"
+      className={styles.facade}
+      onClick={() => (declined ? window.open(toMapsHref(query), "_blank", "noopener,noreferrer") : setLoaded(true))}
+      aria-label={`${declined ? "Open in Google Maps" : "Load map"}: ${title}`}
+    >
       <MapPin size={26} />
-      <span className={styles.label}>Tap to load map</span>
+      <span className={styles.label}>{declined ? "Open in Google Maps" : "Tap to load map"}</span>
     </button>
   )
 }

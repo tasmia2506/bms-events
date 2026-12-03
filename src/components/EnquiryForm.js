@@ -19,8 +19,8 @@ const initialState = {
   requirements: "",
 }
 
-export default function EnquiryForm() {
-  const [form, setForm] = useState(initialState)
+export default function EnquiryForm({ defaultProducts = "" }) {
+  const [form, setForm] = useState({ ...initialState, products: defaultProducts })
   const [errors, setErrors] = useState({})
   const [status, setStatus] = useState("idle")
 
