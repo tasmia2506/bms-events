@@ -37,13 +37,6 @@
   object-fit: cover;
 }
 
-.logoRule {
-  display: block;
-  width: 1px;
-  height: 30px;
-  background-color: var(--color-royal);
-}
-
 .logoText {
   display: flex;
   flex-direction: column;
