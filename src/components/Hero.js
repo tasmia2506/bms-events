@@ -62,11 +62,11 @@ export default function Hero() {
       <div className={styles.visual}>
         <div className={styles.imageWrap}>
           <picture>
-            <source media="(min-width: 768px)" srcSet="/images/hero-desktop.webp" width="1600" height="900" />
+            <source media="(min-width: 768px)" srcSet="/images/hero-desktop.webp" width="1365" height="768" />
             <img
               src="/images/hero-mobile.webp"
-              width="900"
-              height="1600"
+              width="895"
+              height="768"
               alt="BMS Tent House event collage — premium tent canopy, dining tables, lounge furniture, stage with sound and lighting, and cooling equipment"
               fetchPriority="high"
               decoding="async"

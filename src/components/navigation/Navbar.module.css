@@ -135,6 +135,13 @@
   color: var(--color-royal);
 }
 
+/* Over the hero artwork the number needs its own backing to stay readable. */
+.headerTransparent .phoneLink {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background-color: var(--color-ivory);
+}
+
 .phoneLink svg {
   color: var(--color-royal);
 }

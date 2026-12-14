@@ -20,9 +20,6 @@ export const yearsOfExperience = 35
 // Primary number is used for the main click-to-call / WhatsApp CTAs site-wide.
 export const contacts = [
   { name: "Syed Sikandar", role: "Owner", phone: "9845001633" },
-  { name: "Naveed", role: "Second Son", phone: "7204099021" },
-  { name: "Afreed", role: "Elder Son", phone: "9380411870" },
-  { name: "Shahid", role: "Third Son", phone: "6364584165" },
 ]
 
 export const primaryContact = contacts[0]
@@ -46,7 +43,7 @@ export const branches = [
     name: "Electronic City",
     address: "Electronic City, Bengaluru — full address available on request",
     addressVerified: false,
-    phone: contacts[1].phone,
+    phone: primaryContact.phone,
     mapsQuery: "BMS Tent House, Electronic City, Bengaluru",
   },
   {
@@ -54,7 +51,7 @@ export const branches = [
     name: "Electronic City — Neeladri Road",
     address: "Neeladri Road, Electronic City, Bengaluru — full address available on request",
     addressVerified: false,
-    phone: contacts[2].phone,
+    phone: primaryContact.phone,
     mapsQuery: "Neeladri Road, Electronic City, Bengaluru",
   },
   {
@@ -62,7 +59,7 @@ export const branches = [
     name: "Bellandur Road",
     address: "Bellandur Road, Bengaluru — full address available on request",
     addressVerified: false,
-    phone: contacts[3].phone,
+    phone: primaryContact.phone,
     mapsQuery: "Bellandur Road, Bengaluru",
   },
 ]

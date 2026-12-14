@@ -10,8 +10,6 @@
   align-items: flex-start;
   overflow: hidden;
   background-color: #fffff0; /* Warm Ivory — blends in while the image loads */
-  /* Mobile: portrait artwork (9:16) — never shorter than the image's own ratio */
-  min-height: max(177.78vw, 975px);
 }
 
 .imageWrap {
@@ -297,8 +295,30 @@
   }
 }
 
-/* Mobile: compact the CTA row so the copy fits in the ivory area above the setup */
+/* Mobile: copy first, then the artwork directly underneath (no fixed height, so no gap) */
 @media (max-width: 767.98px) {
+  .visual {
+    flex-direction: column;
+    background: url("/images/hero-mobile-corner.webp") top left / min(85%, 330px) auto no-repeat,
+      #fdead9;
+  }
+
+  .imageWrap {
+    order: 2;
+    position: relative;
+    inset: auto;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .imageEl {
+    height: auto;
+  }
+
+  .bottomRow {
+    bottom: 10px;
+  }
+
   .content {
     padding-bottom: 0;
   }
