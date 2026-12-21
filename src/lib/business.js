@@ -28,6 +28,10 @@ export const primaryWhatsApp = primaryContact.phone
 export const toTelHref = (phone) => `tel:+91${phone}`
 export const toWhatsAppHref = (phone, message) => `https://wa.me/91${phone}?text=${encodeURIComponent(message)}`
 
+// The head office's own Google Maps listing (share link supplied by the business).
+const headOfficePlace = "BMS TENT HOUSE BOMMANAHALLI, BMS Akbar Rd, Virat Nagar, Bommanahalli, Bengaluru, Karnataka 560068"
+const headOfficeMapsUrl = "https://maps.app.goo.gl/JZuD9s6Y6EkXXPXD7"
+
 export const branches = [
   {
     id: "bommanahalli",
@@ -36,7 +40,7 @@ export const branches = [
     address: "222, BMS Akbar Rd, Virat Nagar, Bommanahalli, Bengaluru, Karnataka 560068",
     addressVerified: true,
     phone: primaryContact.phone,
-    mapsQuery: "222, BMS Akbar Rd, Virat Nagar, Bommanahalli, Bengaluru, Karnataka 560068",
+    mapsQuery: headOfficePlace,
   },
   {
     id: "electronic-city",
@@ -64,7 +68,10 @@ export const branches = [
   },
 ]
 
-export const toMapsHref = (query) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`
+export const toMapsHref = (query) =>
+  query === headOfficePlace
+    ? headOfficeMapsUrl
+    : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`
 
 // Enquiry form submission endpoint (FormSubmit — no backend required).
 // First submission from a new business email requires a one-time confirmation
