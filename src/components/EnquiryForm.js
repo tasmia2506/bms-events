@@ -17,7 +17,11 @@ const initialState = {
   products: "",
   guestCount: "",
   requirements: "",
+  _honey: "", // hidden spam trap: people leave it empty, bots fill it
 }
+
+// Accepts "+91 98450 01633", "98450-01633" and similar.
+const cleanPhone = (value) => value.replace(/[\s-]/g, "").replace(/^(\+?91|0)(?=\d{10}$)/, "")
 
 export default function EnquiryForm({ defaultProducts = "" }) {
   const [form, setForm] = useState({ ...initialState, products: defaultProducts })
@@ -29,9 +33,10 @@ export default function EnquiryForm({ defaultProducts = "" }) {
   const validate = () => {
     const next = {}
     if (!form.name.trim()) next.name = "Please enter your full name."
-    if (!/^[6-9]\d{9}$/.test(form.phone.trim())) next.phone = "Enter a valid 10-digit phone number."
+    if (!/^[6-9]\d{9}$/.test(cleanPhone(form.phone))) next.phone = "Enter a valid 10-digit phone number."
     if (!form.eventType.trim()) next.eventType = "Please select the event type."
     if (!form.eventDate.trim()) next.eventDate = "Please select an event date."
+    else if (form.eventDate < new Date().toLocaleDateString("en-CA")) next.eventDate = "Please pick today or a later date."
     if (!form.eventLocation.trim()) next.eventLocation = "Please tell us the event location."
     setErrors(next)
     return Object.keys(next).length === 0
@@ -48,7 +53,8 @@ export default function EnquiryForm({ defaultProducts = "" }) {
         body: JSON.stringify({
           _subject: `New Enquiry — ${form.eventType || "Event"} on ${form.eventDate || "TBD"}`,
           Name: form.name,
-          Phone: form.phone,
+          Phone: cleanPhone(form.phone),
+          _honey: form._honey,
           "Event Type": form.eventType,
           "Event Date": form.eventDate,
           "Event Location": form.eventLocation,
@@ -57,7 +63,9 @@ export default function EnquiryForm({ defaultProducts = "" }) {
           "Additional Requirements": form.requirements,
         }),
       })
-      if (!res.ok) throw new Error("Request failed")
+      // FormSubmit can answer 200 while refusing delivery (e.g. inbox not yet activated).
+      const data = await res.json().catch(() => null)
+      if (!res.ok || String(data?.success) !== "true") throw new Error("Request failed")
       setStatus("success")
       setForm(initialState)
     } catch {
@@ -81,6 +89,7 @@ export default function EnquiryForm({ defaultProducts = "" }) {
 
   return (
     <form onSubmit={handleSubmit} noValidate className={styles.form}>
+      <input type="text" name="_honey" value={form._honey} onChange={update("_honey")} tabIndex={-1} autoComplete="off" aria-hidden="true" hidden />
       <div className={styles.field}>
         <input className={styles.input} placeholder="Full Name *" value={form.name} onChange={update("name")} aria-invalid={!!errors.name} />
         {errors.name && <p className={styles.error}>{errors.name}</p>}

@@ -102,7 +102,7 @@ export default function Navbar() {
       <header ref={headerRef} className={`${styles.header} ${transparent ? styles.headerTransparent : ""}`}>
         <div className={styles.inner}>
           <Link href="/" className={styles.logo}>
-            <Image src="/images/logo/bms-logo.webp" alt="" width={40} height={40} className={styles.logoMark} />
+            <Image src="/images/logo/bms-logo-gold.webp" alt="" width={40} height={40} className={styles.logoMark} />
             <span className={styles.logoText}>
               <span className={styles.logoMain}>{business.name.split(" ")[0]}</span>
               <span className={styles.logoSub}>Tent House</span>

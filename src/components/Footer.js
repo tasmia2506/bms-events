@@ -29,7 +29,7 @@ export default function Footer() {
       <div className={styles.grid}>
         <div className={styles.brandCol}>
           <Link href="/" className={styles.brandLink}>
-            <Image src="/images/logo/bms-logo.webp" alt="" width={52} height={52} className={styles.logoMark} />
+            <Image src="/images/logo/bms-logo-gold.webp" alt="" width={52} height={52} className={styles.logoMark} />
             <span className={styles.brandText}>
               <span className={styles.brandName}>BMS</span>
               <span className={styles.brandSub}>Tent House</span>

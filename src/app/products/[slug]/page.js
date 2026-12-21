@@ -12,13 +12,16 @@ export function generateStaticParams() {
   return categories.map((c) => ({ slug: c.slug }))
 }
 
+// Search results cut descriptions off at about 160 characters; end on a whole word.
+const toSnippet = (text, max = 158) => (text.length <= max ? text : `${text.slice(0, text.lastIndexOf(" ", max))}…`)
+
 export async function generateMetadata({ params }) {
   const { slug } = await params
   const category = getCategory(slug)
   if (!category) return {}
   return {
     title: category.name,
-    description: `${category.description} Enquire or request a quote from BMS Tent House, Bengaluru.`,
+    description: toSnippet(`${category.description} Rent from BMS Tent House, Bengaluru.`),
   }
 }
 

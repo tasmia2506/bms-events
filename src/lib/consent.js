@@ -2,34 +2,23 @@
 
 import { useSyncExternalStore } from "react"
 
-const KEY = "bms-cookie-consent"
+const KEY = "bms_consent"
 const EVENT = "bms-consent-change"
-let memory = "" // fallback when storage is blocked
+const SIX_MONTHS = 60 * 60 * 24 * 182
 
-const read = () => {
-  try {
-    return window.localStorage.getItem(KEY) ?? memory
-  } catch {
-    return memory
-  }
-}
+const read = () => document.cookie.match(new RegExp(`(?:^|; )${KEY}=(accepted|declined)`))?.[1] ?? ""
 
+/** Saves the choice in a first-party cookie for six months; pass "" to forget it. */
 export function setConsent(value) {
-  memory = value
-  try {
-    if (value) window.localStorage.setItem(KEY, value)
-    else window.localStorage.removeItem(KEY)
-  } catch {}
+  const secure = window.location.protocol === "https:" ? "; Secure" : ""
+  const maxAge = value ? SIX_MONTHS : 0
+  document.cookie = `${KEY}=${value}; Max-Age=${maxAge}; Path=/; SameSite=Lax${secure}`
   window.dispatchEvent(new Event(EVENT))
 }
 
 const subscribe = (onChange) => {
   window.addEventListener(EVENT, onChange)
-  window.addEventListener("storage", onChange)
-  return () => {
-    window.removeEventListener(EVENT, onChange)
-    window.removeEventListener("storage", onChange)
-  }
+  return () => window.removeEventListener(EVENT, onChange)
 }
 
 /** "accepted" | "declined" | "" (not chosen yet) | null (during server render) */

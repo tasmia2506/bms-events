@@ -3,7 +3,7 @@ import styles from "./page.module.css"
 
 export const metadata = {
   title: "Terms & Conditions",
-  description: "Terms and Conditions for BMS Tent House rental enquiries.",
+  description: "Terms and conditions for rental enquiries, quotes and product availability at BMS Tent House, Bengaluru.",
 }
 
 export default function Terms() {

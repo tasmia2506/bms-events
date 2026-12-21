@@ -54,7 +54,7 @@ export const metadata = {
     template: "%s | BMS Tent House",
   },
   description:
-    "Premium tent, furniture and event infrastructure rentals for weddings, corporate events and celebrations in Bengaluru. 35 years of experience. No compromise in quality.",
+    "Tent, furniture and event equipment rentals for weddings, corporate events and celebrations in Bengaluru. 35 years of experience. No compromise in quality.",
 }
 
 export const viewport = {
@@ -69,7 +69,7 @@ const localBusiness = {
   slogan: business.tagline,
   url: siteUrl,
   image: `${siteUrl}/images/og-image.jpg`,
-  logo: `${siteUrl}/images/logo/bms-logo.webp`,
+  logo: `${siteUrl}/images/logo/bms-logo-gold.webp`,
   telephone: `+91${primaryContact.phone}`,
   email: business.email,
   address: {
